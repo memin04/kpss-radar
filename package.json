@@ -1,14 +1,16 @@
 {
-  "name": "kpss_radar",
+  "name": "kpss-radar",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "fetch": "node scripts/fetch_kpss.mjs"
   },
   "dependencies": {
+    "lucide-react": "^1.96.0",
     "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1"

@@ -1,0 +1,92 @@
+name: KPSS İlanlarını Güncelle
+
+on:
+  schedule:
+    # Her gün Türkiye saatiyle 09:00 (UTC 06:00)
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-kpss
+  cancel-in-progress: false
+
+jobs:
+  fetch-listings:
+    name: Resmi KPSS kaynaklarını tara ve kaydet
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      - name: Node.js kur
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Bağımlılıkları yükle
+        run: npm ci
+
+      - name: KPSS ilanlarını çek
+        run: npm run fetch
+
+      - name: Tarama özetini oluştur
+        id: summary
+        run: |
+          node --input-type=module << 'EOF'
+          import fs from "node:fs";
+
+          const data = JSON.parse(fs.readFileSync("src/data/listings.json", "utf8"));
+          const total = data.totalCount ?? data.listings?.length ?? 0;
+          const newCount = data.newCount ?? 0;
+          const counts = data.sourceCounts ?? {};
+          const warnings = Array.isArray(data.warnings) ? data.warnings : [];
+
+          const summaryLines = [
+            "### KPSS Radar Günlük Tarama Özeti",
+            "",
+            `- **Güncelleme:** \`${data.updatedAt ?? "-"}\``,
+            `- **Toplam İlan:** **${total}**`,
+            `- **Yeni Eklenen (\`newCount\`):** **${newCount}**`,
+            "",
+            "#### Kaynak Bazlı Sayılar",
+            ...Object.entries(counts).map(([k, v]) => `- **${k}:** ${v}`),
+          ];
+
+          if (warnings.length > 0) {
+            summaryLines.push("", "#### Uyarılar", ...warnings.map((w) => `- ⚠️ ${w}`));
+          }
+
+          if (process.env.GITHUB_STEP_SUMMARY) {
+            fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, summaryLines.join("\n") + "\n");
+          }
+
+          if (process.env.GITHUB_OUTPUT) {
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, `total=${total}\nnew_count=${newCount}\n`);
+          }
+          EOF
+
+      - name: Değişiklik varsa commit ve push yap
+        env:
+          TOTAL_COUNT: ${{ steps.summary.outputs.total }}
+          NEW_COUNT: ${{ steps.summary.outputs.new_count }}
+        run: |
+          if [ -z "$(git status --porcelain src/data/listings.json)" ]; then
+            echo "src/data/listings.json değişmedi; commit atlanıyor."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add src/data/listings.json
+          if [ "${NEW_COUNT:-0}" -gt 0 ]; then
+            git commit -m "chore(data): KPSS ilanları güncellendi (+${NEW_COUNT} yeni, toplam ${TOTAL_COUNT})"
+          else
+            git commit -m "chore(data): KPSS ilanları tazelendi (toplam ${TOTAL_COUNT})"
+          fi
+          git push
