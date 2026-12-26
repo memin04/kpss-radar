@@ -126,8 +126,9 @@ export function ListingDetailModal({
   );
   const isSbbListing =
     listing.source === "SBB Kamu İlan" || isSbbSessionDetailUrl(resolvedUrl);
-  const sbbCodeValue =
-    extractSbbKod(resolvedUrl) ?? listing.hash ?? listing.id;
+  const sbbKod = isSbbListing ? extractSbbKod(resolvedUrl) : null;
+  const sbbPortalUrl = `${SOURCE_ROOT_DOMAINS.sbbKamuIlan}/`;
+  const displayTargetUrl = isSbbListing ? sbbPortalUrl : resolvedUrl;
 
   const progressPercent =
     checklistItems.length > 0
@@ -142,8 +143,9 @@ export function ListingDetailModal({
   };
 
   const handleCopySbbKod = async () => {
+    if (!sbbKod) return;
     try {
-      await navigator.clipboard.writeText(sbbCodeValue);
+      await navigator.clipboard.writeText(sbbKod);
       setCopiedKod(true);
       if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
       copyTimerRef.current = setTimeout(() => setCopiedKod(false), 2000);
@@ -511,10 +513,10 @@ export function ListingDetailModal({
           </form>
         </div>
 
-        {/* Target URL small preview + SBB shortcut actions */}
+        {/* Target URL small preview */}
         <div className="mt-4 rounded-xl border border-slate-200/80 bg-slate-50/70 px-3.5 py-3">
           <div className="flex items-start gap-2">
-            {resolvedUrl ? (
+            {displayTargetUrl ? (
               <Link2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-slate-400" />
             ) : (
               <Link2Off className="mt-0.5 h-3.5 w-3.5 shrink-0 text-slate-400" />
@@ -523,45 +525,20 @@ export function ListingDetailModal({
               <p className="text-[11px] font-semibold text-slate-500">
                 Hedef Resmi Bağlantı
               </p>
-              {resolvedUrl ? (
+              {displayTargetUrl ? (
                 <p className="mt-0.5 break-all font-mono text-[11px] leading-relaxed text-slate-600">
-                  {resolvedUrl}
+                  {displayTargetUrl}
                 </p>
               ) : (
                 <p className="mt-0.5 text-[11px] text-slate-500">
                   Bu ilan için geçerli bir resmi bağlantı bulunamadı.
                 </p>
               )}
-
               {isSbbListing && (
-                <div className="mt-2.5 flex flex-wrap items-center gap-2 border-t border-slate-200/70 pt-2.5">
-                  <button
-                    type="button"
-                    onClick={handleCopySbbKod}
-                    className={`inline-flex h-8 items-center gap-1.5 rounded-lg border px-2.5 text-xs font-semibold transition-colors ${
-                      copiedKod
-                        ? "border-emerald-200 bg-emerald-50 text-emerald-700"
-                        : "border-slate-200 bg-white text-slate-700 hover:bg-slate-100"
-                    }`}
-                  >
-                    {copiedKod ? (
-                      <Check className="h-3.5 w-3.5" />
-                    ) : (
-                      <Copy className="h-3.5 w-3.5" />
-                    )}
-                    <span>{copiedKod ? "Kopyalandı" : "Kodu Kopyala"}</span>
-                  </button>
-
-                  <a
-                    href={`${SOURCE_ROOT_DOMAINS.sbbKamuIlan}/`}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-blue-200 bg-blue-50 px-2.5 text-xs font-semibold text-blue-700 transition-colors hover:bg-blue-100"
-                  >
-                    <span>Portalı Aç (kamuilan.sbb.gov.tr)</span>
-                    <ExternalLink className="h-3 w-3" />
-                  </a>
-                </div>
+                <p className="mt-1 text-[11px] text-slate-500">
+                  SBB Kamu İlan detay bağlantıları doğrudan dış yönlendirmede
+                  oturum hatası (404) verebildiği için ana portal açılır.
+                </p>
               )}
             </div>
           </div>
@@ -597,7 +574,38 @@ export function ListingDetailModal({
             {isSaved ? "Kaydedildi" : "Kaydet"}
           </button>
 
-          {resolvedUrl ? (
+          {isSbbListing ? (
+            <>
+              {sbbKod && (
+                <button
+                  type="button"
+                  onClick={handleCopySbbKod}
+                  className={`inline-flex h-10 flex-1 items-center justify-center gap-1.5 rounded-xl border px-3.5 text-sm font-semibold transition-colors sm:flex-none ${
+                    copiedKod
+                      ? "border-emerald-200 bg-emerald-50 text-emerald-700"
+                      : "border-slate-200 bg-white text-slate-700 hover:bg-slate-50"
+                  }`}
+                >
+                  {copiedKod ? (
+                    <Check className="h-4 w-4" />
+                  ) : (
+                    <Copy className="h-4 w-4" />
+                  )}
+                  <span>{copiedKod ? "Kopyalandı" : "Kodu Kopyala"}</span>
+                </button>
+              )}
+
+              <a
+                href={sbbPortalUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex h-10 w-full items-center justify-center gap-1.5 rounded-xl bg-blue-600 px-4 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-blue-700 sm:w-auto"
+              >
+                <span>Portalı Aç</span>
+                <ExternalLink className="h-4 w-4" />
+              </a>
+            </>
+          ) : resolvedUrl ? (
             <a
               href={resolvedUrl}
               target="_blank"

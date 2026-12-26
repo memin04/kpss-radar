@@ -1,11 +1,13 @@
 "use client";
 
+import { useEffect, useRef, useState } from "react";
 import {
   AlertCircle,
   Bookmark,
   Calendar,
   Check,
   CheckCircle2,
+  Copy,
   ExternalLink,
   Eye,
   Info,
@@ -24,7 +26,12 @@ import {
   getDeadlineBadgeInfo,
   type DeadlineTone,
 } from "@/lib/dateUtils";
-import { resolveListingUrl } from "@/lib/urlUtils";
+import {
+  extractSbbKod,
+  isSbbSessionDetailUrl,
+  resolveListingUrl,
+  SOURCE_ROOT_DOMAINS,
+} from "@/lib/urlUtils";
 
 interface ListingCardProps {
   listing: KpssListing;
@@ -88,6 +95,15 @@ export function ListingCard({
   onToggleSaved,
   onOpenDetail,
 }: ListingCardProps) {
+  const [copiedKod, setCopiedKod] = useState(false);
+  const copyTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
+    };
+  }, []);
+
   const eligibilityConfig = ELIGIBILITY_STYLES[eligibility.status];
   const EligibilityIcon = eligibilityConfig.icon;
   const deadlineInfo = getDeadlineBadgeInfo(listing, referenceDate);
@@ -100,6 +116,22 @@ export function ListingCard({
     listing.source,
     listing.applicationChannel
   );
+  const isSbbListing =
+    listing.source === "SBB Kamu İlan" || isSbbSessionDetailUrl(resolvedUrl);
+  const sbbKod = isSbbListing ? extractSbbKod(resolvedUrl) : null;
+  const sbbPortalUrl = `${SOURCE_ROOT_DOMAINS.sbbKamuIlan}/`;
+
+  const handleCopySbbKod = async () => {
+    if (!sbbKod) return;
+    try {
+      await navigator.clipboard.writeText(sbbKod);
+      setCopiedKod(true);
+      if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
+      copyTimerRef.current = setTimeout(() => setCopiedKod(false), 2000);
+    } catch {
+      // Clipboard API unavailable
+    }
+  };
 
   const dateText = listing.deadline
     ? `Son Başvuru: ${formatTurkishDate(listing.deadline)}`
@@ -219,7 +251,41 @@ export function ListingCard({
             <span>{isSaved ? "Kaydedildi" : "Kaydet"}</span>
           </button>
 
-          {resolvedUrl ? (
+          {isSbbListing ? (
+            <>
+              {sbbKod && (
+                <button
+                  type="button"
+                  onClick={handleCopySbbKod}
+                  className={`inline-flex h-8.5 flex-1 items-center justify-center gap-1 rounded-lg border px-2.5 text-xs font-semibold transition-colors sm:flex-none ${
+                    copiedKod
+                      ? "border-emerald-200 bg-emerald-50 text-emerald-700"
+                      : "border-slate-200 bg-white text-slate-700 hover:border-slate-300 hover:bg-slate-50"
+                  }`}
+                >
+                  {copiedKod ? (
+                    <Check className="h-3.5 w-3.5" />
+                  ) : (
+                    <Copy className="h-3.5 w-3.5" />
+                  )}
+                  <span>{copiedKod ? "Kopyalandı" : "Kodu Kopyala"}</span>
+                </button>
+              )}
+              <a
+                href={sbbPortalUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`inline-flex h-8.5 flex-1 items-center justify-center gap-1 rounded-lg px-3 text-xs font-semibold transition-colors sm:flex-none ${
+                  isExpired
+                    ? "border border-slate-200 bg-slate-100 text-slate-600 hover:bg-slate-200/80"
+                    : "bg-blue-600 text-white shadow-2xs hover:bg-blue-700"
+                }`}
+              >
+                <span>Portalı Aç</span>
+                <ExternalLink className="h-3 w-3" />
+              </a>
+            </>
+          ) : resolvedUrl ? (
             <a
               href={resolvedUrl}
               target="_blank"
