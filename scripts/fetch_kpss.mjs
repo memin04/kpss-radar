@@ -951,17 +951,20 @@ async function fetchSbbKamuIlanListings(todayIso) {
   return results;
 }
 
-async function readExistingData() {
+async function readExistingPayload() {
   try {
     const raw = await fs.readFile(OUTPUT_PATH, "utf8");
     const parsed = JSON.parse(raw);
-    if (Array.isArray(parsed?.listings)) {
-      return parsed.listings;
-    }
+    return {
+      listings: Array.isArray(parsed?.listings) ? parsed.listings : [],
+      healthHistory: Array.isArray(parsed?.healthHistory)
+        ? parsed.healthHistory
+        : [],
+    };
   } catch {
     // First run or file does not exist yet
   }
-  return [];
+  return { listings: [], healthHistory: [] };
 }
 
 async function main() {
@@ -1037,7 +1040,8 @@ async function main() {
   }
 
   // Merge with existing listings.json using URL + Title SHA-256 hash deduplication
-  const existingListings = await readExistingData();
+  const existingPayload = await readExistingPayload();
+  const existingListings = existingPayload.listings;
   const isIncrementalRun = existingListings.length > 0;
   const dedupMap = new Map();
 
@@ -1126,6 +1130,22 @@ async function main() {
     return a.institution.localeCompare(b.institution, "tr");
   });
 
+  const healthHistoryEntry = {
+    checkedAt: updatedAt,
+    date: todayIso,
+    totalCount: mergedListings.length,
+    newCount: newAddedCount,
+    sourceCounts,
+    warningsCount: warnings.length,
+  };
+
+  const healthHistory = [
+    ...existingPayload.healthHistory.filter(
+      (item) => item && typeof item.checkedAt === "string"
+    ),
+    healthHistoryEntry,
+  ].slice(-7);
+
   const payload = {
     updatedAt,
     referenceDate: todayIso,
@@ -1133,6 +1153,7 @@ async function main() {
     newCount: newAddedCount,
     sourceCounts,
     warnings,
+    healthHistory,
     sources: sourceReports,
     listings: mergedListings,
   };

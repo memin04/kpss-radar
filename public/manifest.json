@@ -1,0 +1,25 @@
+{
+  "name": "kpss-radar — KPSS Alım Takip",
+  "short_name": "kpss-radar",
+  "description": "ÖSYM, Kariyer Kapısı ve SBB Kamu İlan KPSS duyurularını tek panelden takip edin.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F6F8FB",
+  "theme_color": "#2563EB",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ]
+}

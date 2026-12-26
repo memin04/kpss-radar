@@ -103,3 +103,18 @@ export function isSbbSessionDetailUrl(url: string | null): boolean {
     return false;
   }
 }
+
+/**
+ * SBB Kamu İlan detay linkinden `kod` parametresini döndürür.
+ */
+export function extractSbbKod(url: string | null): string | null {
+  if (!url) return null;
+  try {
+    const parsed = new URL(url);
+    if (parsed.hostname.toLowerCase() !== "kamuilan.sbb.gov.tr") return null;
+    const kod = parsed.searchParams.get("kod")?.trim();
+    return kod && kod.length > 0 ? kod : null;
+  } catch {
+    return null;
+  }
+}

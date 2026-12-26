@@ -2,12 +2,14 @@
   "name": "kpss-radar",
   "version": "0.1.0",
   "private": true,
+  "author": "Muhammet Emin Yakut <https://github.com/memin04>",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "fetch": "node scripts/fetch_kpss.mjs"
+    "fetch": "node scripts/fetch_kpss.mjs",
+    "check": "node scripts/check_listings.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.96.0",

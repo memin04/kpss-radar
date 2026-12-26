@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 
@@ -19,6 +19,26 @@ export const metadata: Metadata = {
   title: "kpss-radar — KPSS Kamu Personeli Alım Takip Platformu",
   description:
     "Ortaöğretim, Önlisans ve Lisans KPSS kamu personeli alım ilanlarını şehir, kurum ve uygunluk durumuna göre tek panelden takip edin.",
+  applicationName: "kpss-radar",
+  manifest: "/manifest.json",
+  icons: {
+    icon: [
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/favicon.ico", sizes: "any" },
+    ],
+    apple: "/icon.svg",
+  },
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: "default",
+    title: "kpss-radar",
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#2563EB",
+  width: "device-width",
+  initialScale: 1,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

@@ -3,7 +3,11 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   AlertTriangle,
+  CheckCircle2,
   ChevronDown,
+  ClockAlert,
+  Download,
+  FileText,
   FilterX,
   Inbox,
   RotateCcw,
@@ -15,7 +19,10 @@ import {
   type EducationLevel,
   type KpssListing,
 } from "@/data/mockListings";
-import type { LoadedListingsData } from "@/lib/loadListings";
+import type {
+  HealthHistoryEntry,
+  LoadedListingsData,
+} from "@/lib/loadListings";
 import {
   evaluateListingEligibility,
   type ComputedEligibility,
@@ -23,7 +30,16 @@ import {
 } from "@/lib/eligibility";
 import { useStoredIds } from "@/hooks/useStoredIds";
 import { useUserProfile } from "@/hooks/useUserProfile";
-import { getDaysRemaining, isListingActive } from "@/lib/dateUtils";
+import { useListingNotes } from "@/hooks/useListingNotes";
+import {
+  formatTurkishDateTime,
+  getDaysRemaining,
+  isListingActive,
+} from "@/lib/dateUtils";
+import {
+  exportSavedAsCsv,
+  exportSavedAsMarkdown,
+} from "@/lib/exportListings";
 import { RadarHeader } from "@/components/RadarHeader";
 import { SummaryCards, type QuickScope } from "@/components/SummaryCards";
 import { FilterBar, type SortOption } from "@/components/FilterBar";
@@ -42,6 +58,7 @@ const DEFAULT_FALLBACK_REVIEWED_IDS = mockListings
 const EMPTY_IDS: string[] = [];
 const EMPTY_SOURCE_COUNTS: Record<string, number> = {};
 const EMPTY_WARNINGS: string[] = [];
+const EMPTY_HISTORY: HealthHistoryEntry[] = [];
 const PAGE_SIZE = 24;
 
 interface KpssDashboardProps {
@@ -66,6 +83,9 @@ export function KpssDashboard({ initialData }: KpssDashboardProps) {
     ? initialData!.sourceCounts
     : EMPTY_SOURCE_COUNTS;
   const warnings = hasLiveListings ? initialData!.warnings : EMPTY_WARNINGS;
+  const healthHistory = hasLiveListings
+    ? initialData!.healthHistory
+    : EMPTY_HISTORY;
 
   const defaultSavedIds = isFallback ? DEFAULT_FALLBACK_SAVED_IDS : EMPTY_IDS;
   const defaultReviewedIds = isFallback
@@ -81,6 +101,7 @@ export function KpssDashboard({ initialData }: KpssDashboardProps) {
     defaultReviewedIds
   );
   const { profile, saveProfile } = useUserProfile();
+  const { notes, setNote } = useListingNotes();
 
   const [quickScope, setQuickScope] = useState<QuickScope>("all");
   const [search, setSearch] = useState("");
@@ -127,6 +148,24 @@ export function KpssDashboard({ initialData }: KpssDashboardProps) {
     }
     return map;
   }, [listings, profile]);
+
+  const savedListings = useMemo(
+    () => listings.filter((item) => savedSet.has(item.id)),
+    [listings, savedSet]
+  );
+
+  // Kaydedilen veya profiline tam uygun ilanlarda son 48 saat (<= 2 gün) kalanlar
+  const urgent48hListings = useMemo(() => {
+    return listings
+      .filter((item) => {
+        const days = getDaysRemaining(item.deadline, referenceDate);
+        if (days === null || days < 0 || days > 2) return false;
+        const isSaved = savedSet.has(item.id);
+        const isExactMatch = eligibilityMap.get(item.id)?.status === "tam_uygun";
+        return isSaved || isExactMatch;
+      })
+      .sort((a, b) => (a.deadline ?? "").localeCompare(b.deadline ?? ""));
+  }, [listings, referenceDate, savedSet, eligibilityMap]);
 
   const cities = useMemo(() => {
     const unique = Array.from(new Set(listings.map((item) => item.city)));
@@ -242,6 +281,7 @@ export function KpssDashboard({ initialData }: KpssDashboardProps) {
           computed?.label ?? item.eligibilityLabel,
           item.employmentType,
           item.source ?? "",
+          notes[item.id] ?? "",
         ]
           .join(" ")
           .toLocaleLowerCase("tr-TR");
@@ -314,6 +354,7 @@ export function KpssDashboard({ initialData }: KpssDashboardProps) {
     savedSet,
     reviewedSet,
     eligibilityMap,
+    notes,
   ]);
 
   const visibleListings = useMemo(
@@ -425,6 +466,20 @@ export function KpssDashboard({ initialData }: KpssDashboardProps) {
     [saveProfile, showToast]
   );
 
+  const handleExportCsv = useCallback(() => {
+    if (savedListings.length === 0) return;
+    exportSavedAsCsv(savedListings, eligibilityMap, notes, referenceDate);
+    showToast(`${savedListings.length} kaydedilen ilan CSV olarak indirildi`);
+  }, [savedListings, eligibilityMap, notes, referenceDate, showToast]);
+
+  const handleExportMarkdown = useCallback(() => {
+    if (savedListings.length === 0) return;
+    exportSavedAsMarkdown(savedListings, eligibilityMap, notes, referenceDate);
+    showToast(
+      `${savedListings.length} kaydedilen ilan Markdown olarak indirildi`
+    );
+  }, [savedListings, eligibilityMap, notes, referenceDate, showToast]);
+
   const sourceCountsSummary = useMemo(() => {
     const entries = Object.entries(sourceCounts);
     if (entries.length === 0) return "";
@@ -443,7 +498,86 @@ export function KpssDashboard({ initialData }: KpssDashboardProps) {
         onBrandClick={handleResetAll}
       />
 
-      <main className="mx-auto flex w-full max-w-7xl flex-1 flex-col gap-4 px-4 py-4 sm:gap-5 sm:px-6 sm:py-5 lg:px-8">
+      <main className="mx-auto flex w-full max-w-7xl flex-1 flex-col gap-3.5 px-4 py-4 sm:gap-4 sm:px-6 sm:py-5 lg:px-8">
+        {/* Top utility row: 'Güncellendi' badge + 7-run health dots + Saved CSV/Markdown Export */}
+        <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+          <div className="flex flex-wrap items-center gap-2">
+            {!isFallback && updatedAt && (
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-2.5 py-1 text-[11px] font-semibold text-emerald-700 ring-1 ring-inset ring-emerald-600/20">
+                <CheckCircle2 className="h-3.5 w-3.5" />
+                <span>Güncellendi</span>
+                <span className="font-normal text-emerald-700/80 tabular-nums">
+                  • {formatTurkishDateTime(updatedAt)}
+                </span>
+              </span>
+            )}
+
+            {!isFallback && healthHistory.length > 0 && (
+              <div
+                className="hidden items-center gap-1 rounded-full border border-slate-200/80 bg-white px-2.5 py-1 text-[11px] text-slate-500 sm:inline-flex"
+                title={`Son ${healthHistory.length} tarama geçmişi`}
+              >
+                <span>Tarama sağlığı:</span>
+                <span className="inline-flex items-center gap-1">
+                  {healthHistory.map((run) => {
+                    const summaryTitle = `${run.date} • ${Object.entries(
+                      run.sourceCounts
+                    )
+                      .map(([k, v]) => `${k}: ${v}`)
+                      .join(", ")}`;
+                    return (
+                      <span
+                        key={run.checkedAt}
+                        title={summaryTitle}
+                        className={`h-2 w-2 rounded-full ${
+                          run.warningsCount > 0
+                            ? "bg-amber-400"
+                            : "bg-emerald-500"
+                        }`}
+                      />
+                    );
+                  })}
+                </span>
+              </div>
+            )}
+          </div>
+
+          {/* Saved Listings One-Click Export (CSV & Markdown) */}
+          <div className="flex items-center gap-1.5">
+            <span className="hidden text-[11px] font-medium text-slate-500 sm:inline">
+              Kaydedilenleri dışa aktar ({savedListings.length}):
+            </span>
+            <button
+              type="button"
+              disabled={savedListings.length === 0}
+              onClick={handleExportCsv}
+              title={
+                savedListings.length > 0
+                  ? "Kaydedilen ilanları CSV olarak indir"
+                  : "Dışa aktarmak için önce en az bir ilan kaydedin"
+              }
+              className="inline-flex h-7.5 items-center gap-1 rounded-lg border border-slate-200 bg-white px-2.5 text-[11px] font-semibold text-slate-700 transition-colors hover:border-slate-300 hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-45"
+            >
+              <Download className="h-3 w-3 text-slate-500" />
+              <span>CSV</span>
+            </button>
+            <button
+              type="button"
+              disabled={savedListings.length === 0}
+              onClick={handleExportMarkdown}
+              title={
+                savedListings.length > 0
+                  ? "Kaydedilen ilanları Markdown (.md) olarak indir"
+                  : "Dışa aktarmak için önce en az bir ilan kaydedin"
+              }
+              className="inline-flex h-7.5 items-center gap-1 rounded-lg border border-slate-200 bg-white px-2.5 text-[11px] font-semibold text-slate-700 transition-colors hover:border-slate-300 hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-45"
+            >
+              <FileText className="h-3 w-3 text-slate-500" />
+              <span>Markdown</span>
+            </button>
+          </div>
+        </div>
+
         {/* Fallback notice only when listings.json is empty or missing */}
         {isFallback && (
           <div
@@ -528,6 +662,43 @@ export function KpssDashboard({ initialData }: KpssDashboardProps) {
           </div>
         )}
 
+        {/* Slim Son 48 Saat alert band for saved or profile-exact-match listings */}
+        {urgent48hListings.length > 0 && (
+          <div
+            role="status"
+            className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-rose-200/85 bg-rose-50/75 px-3.5 py-2 text-xs text-rose-900"
+          >
+            <div className="flex flex-wrap items-center gap-1.5">
+              <ClockAlert className="h-3.5 w-3.5 shrink-0 text-rose-600" />
+              <span className="font-semibold">Son 48 Saat:</span>
+              <span>
+                Kaydedilen veya profilinize tam uygun{" "}
+                <strong className="tabular-nums">
+                  {urgent48hListings.length}
+                </strong>{" "}
+                ilan kapanmak üzere.
+              </span>
+            </div>
+            <div className="flex flex-wrap items-center gap-1.5">
+              {urgent48hListings.slice(0, 2).map((item) => (
+                <button
+                  key={item.id}
+                  type="button"
+                  onClick={() => setDetailListing(item)}
+                  className="max-w-52 truncate rounded-full bg-white/90 px-2.5 py-0.5 text-[11px] font-semibold text-rose-700 ring-1 ring-inset ring-rose-200 transition-colors hover:bg-rose-100"
+                >
+                  {item.institution}
+                </button>
+              ))}
+              {urgent48hListings.length > 2 && (
+                <span className="text-[11px] font-semibold text-rose-700">
+                  +{urgent48hListings.length - 2} ilan
+                </span>
+              )}
+            </div>
+          </div>
+        )}
+
         {/* Compact Summary Cards */}
         <SummaryCards
           todayCount={summary.todayCount}
@@ -583,6 +754,7 @@ export function KpssDashboard({ initialData }: KpssDashboardProps) {
                     referenceDate={referenceDate}
                     isSaved={savedSet.has(listing.id)}
                     isReviewed={reviewedSet.has(listing.id)}
+                    hasNote={Boolean(notes[listing.id]?.trim())}
                     onToggleSaved={handleToggleSaved}
                     onOpenDetail={setDetailListing}
                   />
@@ -639,22 +811,29 @@ export function KpssDashboard({ initialData }: KpssDashboardProps) {
       </main>
 
       <footer className="mt-6 border-t border-slate-200/80 bg-white/70">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-4 text-xs text-slate-500 sm:flex-row sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-1.5 px-4 py-3.5 text-xs text-slate-500 sm:flex-row sm:px-6 lg:px-8">
           <p>
             <strong className="font-semibold text-slate-700">kpss-radar</strong>{" "}
             •{" "}
             {isFallback
-              ? "Örnek veri seti (fallback) ile çalışmaktadır."
-              : "ÖSYM, Kariyer Kapısı ve SBB Kamu İlan verileriyle beslenmektedir."}
+              ? "Örnek veri seti (fallback)"
+              : "ÖSYM, Kariyer Kapısı ve SBB Kamu İlan verileri"}
           </p>
-          <p>
-            Kesin başvuru koşulları için ilgili kurumun resmi duyuru metnini
-            esas alınız.
+          <p className="text-[11px] text-slate-500">
+            Hazırlayan:{" "}
+            <a
+              href="https://github.com/memin04"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-slate-700 transition-colors hover:text-blue-600"
+            >
+              Muhammet Emin Yakut
+            </a>
           </p>
         </div>
       </footer>
 
-      {/* Detail Modal with Document Checklist */}
+      {/* Detail Modal with Notes, Qualification Codes, SBB Shortcut & Checklist */}
       <ListingDetailModal
         listing={detailListing}
         eligibility={
@@ -666,6 +845,8 @@ export function KpssDashboard({ initialData }: KpssDashboardProps) {
         referenceDate={referenceDate}
         isSaved={detailListing ? savedSet.has(detailListing.id) : false}
         isReviewed={detailListing ? reviewedSet.has(detailListing.id) : false}
+        note={detailListing ? (notes[detailListing.id] ?? "") : ""}
+        onNoteChange={setNote}
         onClose={() => setDetailListing(null)}
         onToggleSaved={handleToggleSaved}
         onToggleReviewed={handleToggleReviewed}

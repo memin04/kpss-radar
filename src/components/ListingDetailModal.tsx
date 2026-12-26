@@ -1,20 +1,23 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import {
   Award,
   Bookmark,
+  BookOpen,
   Building2,
   Calendar,
   Check,
   CheckCircle2,
   ClipboardCheck,
+  Copy,
   ExternalLink,
   GraduationCap,
   Link2,
   Link2Off,
   MapPin,
   Plus,
+  StickyNote,
   Trash2,
   Users,
   X,
@@ -28,6 +31,11 @@ import {
   getDeadlineBadgeInfo,
 } from "@/lib/dateUtils";
 import {
+  extractQualificationCodes,
+  lookupQualificationCode,
+} from "@/lib/qualificationCodes";
+import {
+  extractSbbKod,
   isSbbSessionDetailUrl,
   resolveListingUrl,
   SOURCE_ROOT_DOMAINS,
@@ -39,6 +47,8 @@ interface ListingDetailModalProps {
   referenceDate: string;
   isSaved: boolean;
   isReviewed: boolean;
+  note: string;
+  onNoteChange: (listingId: string, text: string) => void;
   onClose: () => void;
   onToggleSaved: (id: string) => void;
   onToggleReviewed: (id: string) => void;
@@ -50,11 +60,17 @@ export function ListingDetailModal({
   referenceDate,
   isSaved,
   isReviewed,
+  note,
+  onNoteChange,
   onClose,
   onToggleSaved,
   onToggleReviewed,
 }: ListingDetailModalProps) {
   const [newDocLabel, setNewDocLabel] = useState("");
+  const [codeQuery, setCodeQuery] = useState("");
+  const [copiedKod, setCopiedKod] = useState(false);
+  const copyTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
   const {
     items: checklistItems,
     checkedSet,
@@ -63,6 +79,23 @@ export function ListingDetailModal({
     addCustomItem,
     removeCustomItem,
   } = useDocumentChecklist(listing);
+
+  const qualificationCodes = useMemo(
+    () => (listing ? extractQualificationCodes(listing) : []),
+    [listing]
+  );
+
+  const lookupResult = useMemo(() => {
+    const trimmed = codeQuery.trim();
+    if (trimmed.length < 4) return null;
+    return lookupQualificationCode(trimmed);
+  }, [codeQuery]);
+
+  useEffect(() => {
+    return () => {
+      if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
+    };
+  }, []);
 
   useEffect(() => {
     if (!listing) return;
@@ -91,7 +124,10 @@ export function ListingDetailModal({
     listing.source,
     listing.applicationChannel
   );
-  const isSbbDetail = isSbbSessionDetailUrl(resolvedUrl);
+  const isSbbListing =
+    listing.source === "SBB Kamu İlan" || isSbbSessionDetailUrl(resolvedUrl);
+  const sbbCodeValue =
+    extractSbbKod(resolvedUrl) ?? listing.hash ?? listing.id;
 
   const progressPercent =
     checklistItems.length > 0
@@ -103,6 +139,17 @@ export function ListingDetailModal({
     if (!newDocLabel.trim()) return;
     addCustomItem(newDocLabel);
     setNewDocLabel("");
+  };
+
+  const handleCopySbbKod = async () => {
+    try {
+      await navigator.clipboard.writeText(sbbCodeValue);
+      setCopiedKod(true);
+      if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
+      copyTimerRef.current = setTimeout(() => setCopiedKod(false), 2000);
+    } catch {
+      // Clipboard API unavailable
+    }
   };
 
   const eligibilityTone =
@@ -271,8 +318,111 @@ export function ListingDetailModal({
           </p>
         </div>
 
+        {/* Nitelik Kodu Sözlüğü */}
+        <div className="mt-4 rounded-2xl border border-slate-200/85 bg-slate-50/70 p-3.5">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="flex items-center gap-1.5">
+              <BookOpen className="h-4 w-4 text-indigo-600" />
+              <h3 className="text-xs font-bold uppercase tracking-wider text-slate-700">
+                Nitelik Kodu Sözlüğü
+              </h3>
+            </div>
+            <input
+              type="text"
+              inputMode="numeric"
+              maxLength={4}
+              value={codeQuery}
+              onChange={(e) => setCodeQuery(e.target.value.replace(/\D/g, ""))}
+              placeholder="Kod ara (ör. 6225)"
+              aria-label="KPSS nitelik kodu ara"
+              className="h-7.5 w-36 rounded-lg border border-slate-200 bg-white px-2.5 text-xs text-slate-800 placeholder:text-slate-400 focus:border-blue-500 focus:outline-none"
+            />
+          </div>
+
+          {codeQuery.trim().length === 4 && (
+            <div className="mt-2 rounded-xl bg-indigo-50/80 px-3 py-2 text-xs ring-1 ring-inset ring-indigo-600/15">
+              {lookupResult ? (
+                <p className="text-indigo-950">
+                  <strong className="font-mono font-bold">
+                    {lookupResult.code}
+                  </strong>{" "}
+                  — <strong>{lookupResult.title}:</strong>{" "}
+                  {lookupResult.description}
+                </p>
+              ) : (
+                <p className="text-slate-600">
+                  <strong className="font-mono">{codeQuery}</strong> kodu hızlı
+                  sözlükte bulunamadı; ÖSYM tercih kılavuzundan kontrol
+                  edebilirsiniz.
+                </p>
+              )}
+            </div>
+          )}
+
+          {qualificationCodes.length > 0 && (
+            <ul className="mt-2.5 space-y-1.5">
+              {qualificationCodes.map((entry) => (
+                <li
+                  key={entry.code}
+                  className="flex items-start gap-2 rounded-xl bg-white px-2.5 py-2 text-xs ring-1 ring-inset ring-slate-200/70"
+                >
+                  <span className="shrink-0 rounded-md bg-indigo-50 px-1.5 py-0.5 font-mono text-[11px] font-bold text-indigo-700">
+                    {entry.code}
+                  </span>
+                  <div className="min-w-0">
+                    <span className="font-semibold text-slate-800">
+                      {entry.title}
+                    </span>
+                    <span className="text-slate-500">
+                      {" "}
+                      — {entry.description}
+                    </span>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+
+        {/* Kısa Not Alanı (localStorage persisted) */}
+        <div className="mt-4 rounded-2xl border border-slate-200/85 bg-slate-50/70 p-3.5">
+          <div className="flex items-center justify-between gap-2">
+            <label
+              htmlFor="listing-personal-note"
+              className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-slate-700"
+            >
+              <StickyNote className="h-4 w-4 text-blue-600" />
+              <span>Kişisel Notum</span>
+            </label>
+            <div className="flex items-center gap-2">
+              {note.trim().length > 0 && (
+                <>
+                  <span className="text-[11px] font-medium text-emerald-700">
+                    Tarayıcıda saklanıyor
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => onNoteChange(listing.id, "")}
+                    className="text-[11px] font-semibold text-slate-500 hover:text-rose-600"
+                  >
+                    Temizle
+                  </button>
+                </>
+              )}
+            </div>
+          </div>
+          <textarea
+            id="listing-personal-note"
+            rows={2}
+            value={note}
+            onChange={(e) => onNoteChange(listing.id, e.target.value)}
+            placeholder="Bu ilanla ilgili kısa notunuz (ör. başvuru yapıldı, belge bekleniyor)..."
+            className="mt-2 w-full resize-none rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs leading-relaxed text-slate-800 placeholder:text-slate-400 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/15"
+          />
+        </div>
+
         {/* Evrak Kontrol Listesi (Per-listing, localStorage persisted) */}
-        <div className="mt-5 rounded-2xl border border-slate-200/90 bg-slate-50/70 p-4">
+        <div className="mt-4 rounded-2xl border border-slate-200/90 bg-slate-50/70 p-4">
           <div className="flex items-center justify-between gap-2">
             <div className="flex items-center gap-2">
               <ClipboardCheck className="h-4 w-4 text-blue-600" />
@@ -361,8 +511,8 @@ export function ListingDetailModal({
           </form>
         </div>
 
-        {/* Target URL small preview */}
-        <div className="mt-4 rounded-xl border border-slate-200/80 bg-slate-50/70 px-3.5 py-2.5">
+        {/* Target URL small preview + SBB shortcut actions */}
+        <div className="mt-4 rounded-xl border border-slate-200/80 bg-slate-50/70 px-3.5 py-3">
           <div className="flex items-start gap-2">
             {resolvedUrl ? (
               <Link2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-slate-400" />
@@ -382,20 +532,36 @@ export function ListingDetailModal({
                   Bu ilan için geçerli bir resmi bağlantı bulunamadı.
                 </p>
               )}
-              {isSbbDetail && (
-                <p className="mt-1 text-[11px] text-amber-800">
-                  Not: SBB Kamu İlan PDF linki dış yönlendirme kısıtı nedeniyle
-                  doğrudan açılmazsa{" "}
+
+              {isSbbListing && (
+                <div className="mt-2.5 flex flex-wrap items-center gap-2 border-t border-slate-200/70 pt-2.5">
+                  <button
+                    type="button"
+                    onClick={handleCopySbbKod}
+                    className={`inline-flex h-8 items-center gap-1.5 rounded-lg border px-2.5 text-xs font-semibold transition-colors ${
+                      copiedKod
+                        ? "border-emerald-200 bg-emerald-50 text-emerald-700"
+                        : "border-slate-200 bg-white text-slate-700 hover:bg-slate-100"
+                    }`}
+                  >
+                    {copiedKod ? (
+                      <Check className="h-3.5 w-3.5" />
+                    ) : (
+                      <Copy className="h-3.5 w-3.5" />
+                    )}
+                    <span>{copiedKod ? "Kopyalandı" : "Kodu Kopyala"}</span>
+                  </button>
+
                   <a
                     href={`${SOURCE_ROOT_DOMAINS.sbbKamuIlan}/`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-semibold underline hover:text-amber-950"
+                    className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-blue-200 bg-blue-50 px-2.5 text-xs font-semibold text-blue-700 transition-colors hover:bg-blue-100"
                   >
-                    kamuilan.sbb.gov.tr
-                  </a>{" "}
-                  üzerinden ilanı açabilirsiniz.
-                </p>
+                    <span>Portalı Aç (kamuilan.sbb.gov.tr)</span>
+                    <ExternalLink className="h-3 w-3" />
+                  </a>
+                </div>
               )}
             </div>
           </div>

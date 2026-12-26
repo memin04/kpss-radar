@@ -63,3 +63,7 @@ git push -u origin main
 3. **Deploy** butonuna tıklayın.
 
 > **Otomatik Güncelleme Akışı:** GitHub Actions her sabah 09:00'da (TR) yeni ilan bulup `src/data/listings.json` dosyasını `main` dalına push ettiğinde, Vercel değişikliği otomatik algılayarak siteyi yeni ilanlar ve güncel **Son Güncelleme** zamanıyla yeniden yayınlar.
+
+## Geliştirici
+
+- **Muhammet Emin Yakut** — GitHub: [memin04](https://github.com/memin04)

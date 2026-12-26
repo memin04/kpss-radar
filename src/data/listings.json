@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T15:02:58.644Z",
-  "referenceDate": "2026-12-26",
+  "updatedAt": "2026-12-26T21:48:20.963Z",
+  "referenceDate": "2026-12-27",
   "totalCount": 126,
   "newCount": 0,
   "sourceCounts": {
@@ -9,6 +9,20 @@
     "SBB Kamu İlan": 71
   },
   "warnings": [],
+  "healthHistory": [
+    {
+      "checkedAt": "2026-12-26T21:48:20.963Z",
+      "date": "2026-12-27",
+      "totalCount": 126,
+      "newCount": 0,
+      "sourceCounts": {
+        "ÖSYM Duyurular": 15,
+        "Kariyer Kapısı": 40,
+        "SBB Kamu İlan": 71
+      },
+      "warningsCount": 0
+    }
+  ],
   "sources": [
     {
       "name": "ÖSYM Duyurular",
@@ -309,14 +323,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=MgmIJG8%2fg2a0ghll0XFX7gHyElSYOMGN8m83Uecjy1va3LaLsnDoIKp8%2fCUDKczh4quk7TGTKr6ugbg%2foh1MX1juJlhJfyaCFCojt5RkRZ16r94SrZyE8jxE0X8WGCAZ",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=S55Jrv7CCL4rONNhgU5SZCCWpOvtr0roUExhw4w%2frpKIl2aKiglxWiW02eEbgbcSf7ciLLlpTKFEjZbpexb1mZMMUJIeAeEJLKB0Gnj%2byrHvWHuQqHA%2f4SwwIXa5d%2fW9",
       "requirements": [
         "Başvuru dönemi: 30 Aralık – 6 Ocak",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=MgmIJG8%2fg2a0ghll0XFX7gHyElSYOMGN8m83Uecjy1va3LaLsnDoIKp8%2fCUDKczh4quk7TGTKr6ugbg%2foh1MX1juJlhJfyaCFCojt5RkRZ16r94SrZyE8jxE0X8WGCAZ"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=S55Jrv7CCL4rONNhgU5SZCCWpOvtr0roUExhw4w%2frpKIl2aKiglxWiW02eEbgbcSf7ciLLlpTKFEjZbpexb1mZMMUJIeAeEJLKB0Gnj%2byrHvWHuQqHA%2f4SwwIXa5d%2fW9"
     },
     {
       "id": "sbb-7ac0cf6a09beb0b0",
@@ -341,14 +355,14 @@
       "eligibilityLabel": "Şartları İncele",
       "eligibilityNote": "Özel bölüm, dil/sınav veya yaş kriterleri içerebilir; başvuru kılavuzunu kontrol edin.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=IBiLo3zxUQBXou7aqRoE3OHHFL8d1Kt10MtzY2W2Q143IPCDhoSx3p9oYgbL25Wx9UT1H2LlLAZcza653orHk7gdPq%2fZ%2fAFRhPS1EYyEXt7N%2bvKI58oOffnKYn4zXYyV",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=dUiZUtCvaJm6InMx3rSJzBf5hYkVihXP0JmXZ3he8%2fDNSYWsSXduttfwVqGdiFOZiHIdRYwjPR1jWTh4gYHxmrjkVQXGaFy1nOVn5G8%2bmjjZ2ZaIh52ezdmDKvD1i26N",
       "requirements": [
         "Başvuru dönemi: 30 Aralık – 6 Ocak",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": true,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=IBiLo3zxUQBXou7aqRoE3OHHFL8d1Kt10MtzY2W2Q143IPCDhoSx3p9oYgbL25Wx9UT1H2LlLAZcza653orHk7gdPq%2fZ%2fAFRhPS1EYyEXt7N%2bvKI58oOffnKYn4zXYyV"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=dUiZUtCvaJm6InMx3rSJzBf5hYkVihXP0JmXZ3he8%2fDNSYWsSXduttfwVqGdiFOZiHIdRYwjPR1jWTh4gYHxmrjkVQXGaFy1nOVn5G8%2bmjjZ2ZaIh52ezdmDKvD1i26N"
     },
     {
       "id": "sbb-01ec50beb8302836",
@@ -373,14 +387,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=AiwCFl0LjUngbMmUkI75HRTF7H7GcyVl64z%2fbhfihoq0uUrkI2aUdkGq8wMfAI5MMNbWjsCzJrEBEO62S742VeVUue2WGKL17Hymjzv2oY45tvBdTXNUXOuWe6a%2bJXoj",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Z4ey7s1rmUA1AfMLhEIg%2bdVPbU9u5Xz9lxqZQGeUFzyQyaTwhvUR07tMQoChdpr6kto8AYRxfMGdjozS558aYuaOIM%2f4YCWpkNW6oK2nJeTRXh%2bNyDHL7oA8vX9h0b9w",
       "requirements": [
         "Başvuru dönemi: 25 Aralık – 8 Ocak",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=AiwCFl0LjUngbMmUkI75HRTF7H7GcyVl64z%2fbhfihoq0uUrkI2aUdkGq8wMfAI5MMNbWjsCzJrEBEO62S742VeVUue2WGKL17Hymjzv2oY45tvBdTXNUXOuWe6a%2bJXoj"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Z4ey7s1rmUA1AfMLhEIg%2bdVPbU9u5Xz9lxqZQGeUFzyQyaTwhvUR07tMQoChdpr6kto8AYRxfMGdjozS558aYuaOIM%2f4YCWpkNW6oK2nJeTRXh%2bNyDHL7oA8vX9h0b9w"
     },
     {
       "id": "sbb-9552c3a8048c74f8",
@@ -405,14 +419,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Nvhe%2fDKS8ezr3MRSerO85r0Ekt%2fRM9wk81n0HMt8LFcN39uashsDfOmP1YahKVsxYTst42UD0JU9IoejHodxhYwT2bMwEkhuCRLf5ayk60LWhFN7C3E85Z%2fZEytQnM9t",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=k1Rh98FibXgTYLWCxq%2fPKBZEuYlS2dp3VKAYrDly5wfFOT7eBJ6UgvZnn2t2kkur64dyW%2bnA5so5GL0tdwUFkT91VkP8AQPHAb7yIauJCHfoelbxg4EZiZQye7Pm7vRy",
       "requirements": [
         "Başvuru dönemi: 25 Aralık – 11 Ocak",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Nvhe%2fDKS8ezr3MRSerO85r0Ekt%2fRM9wk81n0HMt8LFcN39uashsDfOmP1YahKVsxYTst42UD0JU9IoejHodxhYwT2bMwEkhuCRLf5ayk60LWhFN7C3E85Z%2fZEytQnM9t"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=k1Rh98FibXgTYLWCxq%2fPKBZEuYlS2dp3VKAYrDly5wfFOT7eBJ6UgvZnn2t2kkur64dyW%2bnA5so5GL0tdwUFkT91VkP8AQPHAb7yIauJCHfoelbxg4EZiZQye7Pm7vRy"
     },
     {
       "id": "sbb-3c024764801f43e0",
@@ -437,14 +451,14 @@
       "eligibilityLabel": "Şartları İncele",
       "eligibilityNote": "Özel bölüm, dil/sınav veya yaş kriterleri içerebilir; başvuru kılavuzunu kontrol edin.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=3ppgagsIajPNs1kTPfTkpY7r5pLNcHXUElFd7fWlOU36reLqV1CIC3T96k7sFsERmYMmdyu6XV0x6H%2biyWaUF7yvOb4xC6GPjPYbNBEIx675YUBc2yNNFbemhrr%2fOHW%2b",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=k%2f%2bxnQ%2bd9G87sx%2bQuQVEevZ80%2bXUbgZXmadNiVuF%2f2OjiWPbETqjoegc9el9%2fuzadx9fyh3d1XJ7emv3Wbv7TwhT0kLd%2f9XnG2VMuMRJCL%2fSYlzYC3tWip4fteYv%2bbH6",
       "requirements": [
         "Başvuru dönemi: 22 Mart – 26 Mart",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": true,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=3ppgagsIajPNs1kTPfTkpY7r5pLNcHXUElFd7fWlOU36reLqV1CIC3T96k7sFsERmYMmdyu6XV0x6H%2biyWaUF7yvOb4xC6GPjPYbNBEIx675YUBc2yNNFbemhrr%2fOHW%2b"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=k%2f%2bxnQ%2bd9G87sx%2bQuQVEevZ80%2bXUbgZXmadNiVuF%2f2OjiWPbETqjoegc9el9%2fuzadx9fyh3d1XJ7emv3Wbv7TwhT0kLd%2f9XnG2VMuMRJCL%2fSYlzYC3tWip4fteYv%2bbH6"
     },
     {
       "id": "sbb-9dd9c9a584e0bbbe",
@@ -469,14 +483,14 @@
       "eligibilityLabel": "Şartları İncele",
       "eligibilityNote": "Özel bölüm, dil/sınav veya yaş kriterleri içerebilir; başvuru kılavuzunu kontrol edin.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=aE3iGLGIT8NldhLMlqrsxSA14XBQLFQJdW%2bWVEMQWYJO0oYD5uD7Kf6Er6da88SUKkHPNEJBaiC952FtPj2Dxg2jqCYP6r7YaL0FYEqOqs%2f8GwrWhz0OdkFIXuTO%2b9Ni",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=XSC3hxPVv4yZV2qLMOL98jj4TS%2f9uTc3ebJbaMMBqLMEoc7RxWoyFG7sHSZRUT7icL5lJQMga39trOsrRrl96CNA9iZbSYEcdUtzfrQzqa05jlx9v0UElbAFjAjAAR3j",
       "requirements": [
         "Başvuru dönemi: 29 Mart – 2 Nisan",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": true,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=aE3iGLGIT8NldhLMlqrsxSA14XBQLFQJdW%2bWVEMQWYJO0oYD5uD7Kf6Er6da88SUKkHPNEJBaiC952FtPj2Dxg2jqCYP6r7YaL0FYEqOqs%2f8GwrWhz0OdkFIXuTO%2b9Ni"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=XSC3hxPVv4yZV2qLMOL98jj4TS%2f9uTc3ebJbaMMBqLMEoc7RxWoyFG7sHSZRUT7icL5lJQMga39trOsrRrl96CNA9iZbSYEcdUtzfrQzqa05jlx9v0UElbAFjAjAAR3j"
     },
     {
       "id": "sbb-976be2065a2a6c23",
@@ -501,14 +515,14 @@
       "eligibilityLabel": "Şartları İncele",
       "eligibilityNote": "Özel bölüm, dil/sınav veya yaş kriterleri içerebilir; başvuru kılavuzunu kontrol edin.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=t0ENOqwKyfXkVpEkGZ%2bz98SnUJonUgvvx2wOoSV05vg8OR%2bm3dH8IKf%2faSHu4jqUX554e5EDRzIejcA87Vsq7avVUeCzEqAJcouxtu0%2f6HV7B3%2fWTYtlD4cZip4TPGvI",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=exyaTt32bwBvsqpXivSAg0dptH5Hvgos7vCRBZH5kZ7t7QihUeylq1Znn5v00CSt8RkXlpPmwAmZwAoXBkYMMeVlLC2h17EAm2T1hJwm0Psz8IPzF%2btf1QiTirrHTgVa",
       "requirements": [
         "Başvuru dönemi: 29 Mart – 2 Nisan",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": true,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=t0ENOqwKyfXkVpEkGZ%2bz98SnUJonUgvvx2wOoSV05vg8OR%2bm3dH8IKf%2faSHu4jqUX554e5EDRzIejcA87Vsq7avVUeCzEqAJcouxtu0%2f6HV7B3%2fWTYtlD4cZip4TPGvI"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=exyaTt32bwBvsqpXivSAg0dptH5Hvgos7vCRBZH5kZ7t7QihUeylq1Znn5v00CSt8RkXlpPmwAmZwAoXBkYMMeVlLC2h17EAm2T1hJwm0Psz8IPzF%2btf1QiTirrHTgVa"
     },
     {
       "id": "kk-4fc734ffadbf78c5",
@@ -629,14 +643,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=T3qL0TMWx28HOnuIg7pqgtboW04MiH95GLi0vtmIMmEBVIY9UXWtsYfvoP1CNZaXhoU2ZjQMLU7IN5GHQw2zMZSRVLQqz14RS2beu%2bJkxAzHYLNoDwdZrfF%2bRdXIGgbw",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=3ig7fGIqQfG%2bqKCiPNIu4ftZ0N8lCfl74TmzhfOUep5sgtPi%2fV%2fWYY2EQ5Jh94Y47GXOIRrDdKgGV9R2YpdYlcTT3TaFW7Juhxku%2fxG8Gu2FhEWylT8Q7rkmUduGsilN",
       "requirements": [
         "Başvuru dönemi: 24 Aralık – 31 Aralık",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=T3qL0TMWx28HOnuIg7pqgtboW04MiH95GLi0vtmIMmEBVIY9UXWtsYfvoP1CNZaXhoU2ZjQMLU7IN5GHQw2zMZSRVLQqz14RS2beu%2bJkxAzHYLNoDwdZrfF%2bRdXIGgbw"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=3ig7fGIqQfG%2bqKCiPNIu4ftZ0N8lCfl74TmzhfOUep5sgtPi%2fV%2fWYY2EQ5Jh94Y47GXOIRrDdKgGV9R2YpdYlcTT3TaFW7Juhxku%2fxG8Gu2FhEWylT8Q7rkmUduGsilN"
     },
     {
       "id": "sbb-b1861d108e340cb1",
@@ -661,14 +675,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=h3uCgyQR0O72aiL5zmvvGN%2fCdpIy8F4f2MorKbcC6DrXE9qH3Ppk4vUk%2bquuYQ2e58QqOZlkJdDX1%2bNVwr5uPojqVVLN9RY7UYw95e5ylxO9doIGrLlJ0%2b2En0nX%2fqDn",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=5Gzj4H8qP0BInjH2byh0jR7pZXFaQ6lV88s1sphsaALBr2%2fcXMebU3bTCbC467o54FSI7V5dunSku%2bQj0o6snvhjMc%2fzB7lj6qelZq48n2s3VT6p0uSq%2bofIb5YDBCEZ",
       "requirements": [
         "Başvuru dönemi: 24 Aralık – 5 Ocak",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=h3uCgyQR0O72aiL5zmvvGN%2fCdpIy8F4f2MorKbcC6DrXE9qH3Ppk4vUk%2bquuYQ2e58QqOZlkJdDX1%2bNVwr5uPojqVVLN9RY7UYw95e5ylxO9doIGrLlJ0%2b2En0nX%2fqDn"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=5Gzj4H8qP0BInjH2byh0jR7pZXFaQ6lV88s1sphsaALBr2%2fcXMebU3bTCbC467o54FSI7V5dunSku%2bQj0o6snvhjMc%2fzB7lj6qelZq48n2s3VT6p0uSq%2bofIb5YDBCEZ"
     },
     {
       "id": "sbb-6cb53a5430bd4357",
@@ -693,14 +707,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=iTMR1p5B0FGufMwfkpK9DSua3rMdqjUHSQ7zvYLb2A1TMq3Y4VUjfOKNycKIxYNQVJVcl7nYUtgySSeHzOQoG9%2fm2wZbfjj4SMfxXF4pgsbMD7CRpPxcAbKHS3wNQSJT",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=1zMon0uCCg241y7T2r2rbSGiBdUZPgvv0QboO5C9tJRiscqF6QMVTSc7euyGFBBP8eQHAI80MDL%2bgg9WtoC5PpbEGRkP2JcRX96TqBmC9Bq0a5JUL94QjucCxty6zAhw",
       "requirements": [
         "Başvuru dönemi: 24 Aralık – 7 Ocak",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=iTMR1p5B0FGufMwfkpK9DSua3rMdqjUHSQ7zvYLb2A1TMq3Y4VUjfOKNycKIxYNQVJVcl7nYUtgySSeHzOQoG9%2fm2wZbfjj4SMfxXF4pgsbMD7CRpPxcAbKHS3wNQSJT"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=1zMon0uCCg241y7T2r2rbSGiBdUZPgvv0QboO5C9tJRiscqF6QMVTSc7euyGFBBP8eQHAI80MDL%2bgg9WtoC5PpbEGRkP2JcRX96TqBmC9Bq0a5JUL94QjucCxty6zAhw"
     },
     {
       "id": "sbb-1850b9ad77936d0a",
@@ -725,14 +739,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=eHm5Hsa8ljbMY2M6AoewVJuPnBabx9bKsxBR9lsOj1F4qLzMsX6coVyH18fkC1ttHXFzthPHod5S5KoV0M8zX216ovT8YDtfJIYoFN%2fNqtyWFHwJO7SjHT2nwu%2f5RZU4",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=zSUmgmdG%2fwP4nf4Kk%2b97EOOqzq06NOx%2foPCh797HfIHBqtzm8AOjDflReGC2pJN%2fVuQpxjEEx0JGxddmyaR236WFm8YJ676nFrIx20087PvolSZJwM6UW5F4us6RuSub",
       "requirements": [
         "Başvuru dönemi: 24 Aralık – 7 Ocak",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=eHm5Hsa8ljbMY2M6AoewVJuPnBabx9bKsxBR9lsOj1F4qLzMsX6coVyH18fkC1ttHXFzthPHod5S5KoV0M8zX216ovT8YDtfJIYoFN%2fNqtyWFHwJO7SjHT2nwu%2f5RZU4"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=zSUmgmdG%2fwP4nf4Kk%2b97EOOqzq06NOx%2foPCh797HfIHBqtzm8AOjDflReGC2pJN%2fVuQpxjEEx0JGxddmyaR236WFm8YJ676nFrIx20087PvolSZJwM6UW5F4us6RuSub"
     },
     {
       "id": "kk-706c59e0dba2d9c8",
@@ -885,14 +899,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=r%2fGwsyGDZR27x1RbPlPMXPMbbGHV2OBkA2V9bwou6wA7kQKHq75xI%2fEYJk4GkxVpwrimwe2Mm%2fgcJ6JSMHTxC2zbw1MhVRNfh2eBKgVee6yfSvjuypc%2fRtYJJ7bHLfti",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=SAdbtquGXKn3x7ZDg5bUD3v%2b1bUzffi8U0gVToDGqVE76P0rR9M1Bw%2bZh1xciDRYorP6Cx7X%2fdrINhDvD8ygZrNzriwA509i0JgjVkEvF6u4n0AaOxIPSASa7MujZUTK",
       "requirements": [
         "Başvuru dönemi: 23 Aralık – 6 Ocak",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=r%2fGwsyGDZR27x1RbPlPMXPMbbGHV2OBkA2V9bwou6wA7kQKHq75xI%2fEYJk4GkxVpwrimwe2Mm%2fgcJ6JSMHTxC2zbw1MhVRNfh2eBKgVee6yfSvjuypc%2fRtYJJ7bHLfti"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=SAdbtquGXKn3x7ZDg5bUD3v%2b1bUzffi8U0gVToDGqVE76P0rR9M1Bw%2bZh1xciDRYorP6Cx7X%2fdrINhDvD8ygZrNzriwA509i0JgjVkEvF6u4n0AaOxIPSASa7MujZUTK"
     },
     {
       "id": "sbb-d54b34b7d4720e46",
@@ -917,14 +931,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=fAGS7zNlNtu1HuNSFZP4z%2b8pHs76dntUEomg8N7jrFRCLow68vaoPjOy020cwtlya%2b%2bB53t0XOeimIVq9Q%2fn80UDua64%2b0TL1cb2yFlubNrMBTpNqS%2b0vITaFQ4KFhMf",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=OEUhKcojOLH843fgbLP56O8L%2fjx6D3%2f1n3r%2f%2biC6zBHh2FUK1YKmOsSQS%2bneMCCaM96q0CmX83gExF6ci%2f3t5SqjvJjCDVaP3MOz9dRb3lMxWWXQzbdK6qHpOotifzFf",
       "requirements": [
         "Başvuru dönemi: 27 Ocak – 29 Ocak",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=fAGS7zNlNtu1HuNSFZP4z%2b8pHs76dntUEomg8N7jrFRCLow68vaoPjOy020cwtlya%2b%2bB53t0XOeimIVq9Q%2fn80UDua64%2b0TL1cb2yFlubNrMBTpNqS%2b0vITaFQ4KFhMf"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=OEUhKcojOLH843fgbLP56O8L%2fjx6D3%2f1n3r%2f%2biC6zBHh2FUK1YKmOsSQS%2bneMCCaM96q0CmX83gExF6ci%2f3t5SqjvJjCDVaP3MOz9dRb3lMxWWXQzbdK6qHpOotifzFf"
     },
     {
       "id": "sbb-56a74c619e3e71f8",
@@ -949,14 +963,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=J25K6fiBS7n2S%2f1xhzQ3eTtieQZ5%2b5o%2buGwdsbGlRQvkpUmd3NdPtFVyR616caDVsmAiPJNL1J3O9kWbI30Uo24hH3LtZE0mW6qHTXX0%2fzIh2NDAm%2fwqxTAr9UCA3Hu%2f",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=CytSe9ejwS7FbZdajQWM7u0Nj%2bhaEq3Hanq9Fs9Vfyyrejyvin5TUKOmqLehJbGFpcBM8tgqiVxnYmJOONUM2EVifo%2bOsDiYah642ReK9qwt3ggQxryU00hwfZ3KbBTs",
       "requirements": [
         "Başvuru dönemi: 1 Şubat – 3 Şubat",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=J25K6fiBS7n2S%2f1xhzQ3eTtieQZ5%2b5o%2buGwdsbGlRQvkpUmd3NdPtFVyR616caDVsmAiPJNL1J3O9kWbI30Uo24hH3LtZE0mW6qHTXX0%2fzIh2NDAm%2fwqxTAr9UCA3Hu%2f"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=CytSe9ejwS7FbZdajQWM7u0Nj%2bhaEq3Hanq9Fs9Vfyyrejyvin5TUKOmqLehJbGFpcBM8tgqiVxnYmJOONUM2EVifo%2bOsDiYah642ReK9qwt3ggQxryU00hwfZ3KbBTs"
     },
     {
       "id": "sbb-5f5e64fac7b8b33a",
@@ -981,14 +995,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=66NNFsKpLwfQQ8zqmo2uE9b5tZ03WipK3%2f%2bJeRVralg76%2fY8bkqjXx9uLAEoYSqgaQUxVHFp1dGv7X3QVBXQH6j%2fU9MKMUGNDKvOqZt214K7zpGAyqX%2bai8J%2byWrdzvQ",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Cn7k1UIsj7Tc%2fxU%2ferkZ8AzieBjfBjB%2ft4N2cgMbA1wPAyYimAwAxZqfgKaYg1wMrc97GlKSw1BQWVJlGnyaQ67RiRLcKh%2f%2ffGyzBFxMo3hBkvmt04MfwMu5kao689UR",
       "requirements": [
         "Başvuru dönemi: 1 Şubat – 3 Şubat",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=66NNFsKpLwfQQ8zqmo2uE9b5tZ03WipK3%2f%2bJeRVralg76%2fY8bkqjXx9uLAEoYSqgaQUxVHFp1dGv7X3QVBXQH6j%2fU9MKMUGNDKvOqZt214K7zpGAyqX%2bai8J%2byWrdzvQ"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Cn7k1UIsj7Tc%2fxU%2ferkZ8AzieBjfBjB%2ft4N2cgMbA1wPAyYimAwAxZqfgKaYg1wMrc97GlKSw1BQWVJlGnyaQ67RiRLcKh%2f%2ffGyzBFxMo3hBkvmt04MfwMu5kao689UR"
     },
     {
       "id": "sbb-56cd0b9011fc6acf",
@@ -1013,14 +1027,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KqLIwt2%2bUxpeAwRQRSYYBiN%2bpa1aFWldBQRw7i8uryHdpOSutstmdrLwmX6NJLkte1yzLHssSo0u6PdpDJqmuMnmqkxbi%2bgnPbSOfTNWkxzv%2fch0uXJ5bEKKG%2fc0OYdm",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=f2%2fp4hkVU6Qg3VZbJDbbRpJ0lrAg%2bmLvX5oygqx2fuRu7A8kIW%2bIAKaFVueurzn1qQ0MIWluxgfWtZUuHrCXPQWXuCcxz%2ftS6eXliqHN%2fElwG0AgRHDyWOgiizk4q2xx",
       "requirements": [
         "Başvuru dönemi: 1 Şubat – 5 Şubat",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KqLIwt2%2bUxpeAwRQRSYYBiN%2bpa1aFWldBQRw7i8uryHdpOSutstmdrLwmX6NJLkte1yzLHssSo0u6PdpDJqmuMnmqkxbi%2bgnPbSOfTNWkxzv%2fch0uXJ5bEKKG%2fc0OYdm"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=f2%2fp4hkVU6Qg3VZbJDbbRpJ0lrAg%2bmLvX5oygqx2fuRu7A8kIW%2bIAKaFVueurzn1qQ0MIWluxgfWtZUuHrCXPQWXuCcxz%2ftS6eXliqHN%2fElwG0AgRHDyWOgiizk4q2xx"
     },
     {
       "id": "sbb-f32be66775709c5d",
@@ -1045,14 +1059,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Q3LCvVrWcVNkYuL6se8yPv%2fd79hTO1AyeieOTeVdeHGnli0bOQQwdjtvbMJKniGXSTGkAEk2oW8PauWJ%2foZoMh140ha7LK7BVbjmZVqtngd5wuCVlU306tg9s2QxcLhE",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=9jwpIIyk1V7TdDNuvxlxDuL04q1w1noHQ85Z%2fFSz0G%2fR%2buo2vI7vLl8iGGhUQILGSAX0%2bPd0RA%2fbyeQHcChgxMIoe0X7ZnE5POiBMvDatTuRTE7aWL%2fDmyRgZdR%2fEBVG",
       "requirements": [
         "Başvuru dönemi: 8 Şubat – 10 Şubat",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Q3LCvVrWcVNkYuL6se8yPv%2fd79hTO1AyeieOTeVdeHGnli0bOQQwdjtvbMJKniGXSTGkAEk2oW8PauWJ%2foZoMh140ha7LK7BVbjmZVqtngd5wuCVlU306tg9s2QxcLhE"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=9jwpIIyk1V7TdDNuvxlxDuL04q1w1noHQ85Z%2fFSz0G%2fR%2buo2vI7vLl8iGGhUQILGSAX0%2bPd0RA%2fbyeQHcChgxMIoe0X7ZnE5POiBMvDatTuRTE7aWL%2fDmyRgZdR%2fEBVG"
     },
     {
       "id": "sbb-f1c0732b6f65da6e",
@@ -1077,14 +1091,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=CC89RwpkJvU2qGjvP5G%2b7BziWXP8FvZSIv%2bmbAeE2fJYBfkRq4NAhHNM48I0YYkNeLK6VdN%2bPLp1oeEKoBxxa%2bc29fVQdu0gkmmmVBYIGqoWvoS6TGPbQNcwB%2fuuAy5m",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=r%2fOVJDQCri5Bymsr%2bYNP%2fpr9NtHQ%2b%2fs1uqS2OYh1stARvLJFXFR990StltLd%2fZhiDnIBrGMNhr7FTq%2bj5Zr0ki0sFCJP0yd0y8qFJ24vNYgxuajUFQo17nURTVvCosGr",
       "requirements": [
         "Başvuru dönemi: 15 Şubat – 17 Şubat",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=CC89RwpkJvU2qGjvP5G%2b7BziWXP8FvZSIv%2bmbAeE2fJYBfkRq4NAhHNM48I0YYkNeLK6VdN%2bPLp1oeEKoBxxa%2bc29fVQdu0gkmmmVBYIGqoWvoS6TGPbQNcwB%2fuuAy5m"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=r%2fOVJDQCri5Bymsr%2bYNP%2fpr9NtHQ%2b%2fs1uqS2OYh1stARvLJFXFR990StltLd%2fZhiDnIBrGMNhr7FTq%2bj5Zr0ki0sFCJP0yd0y8qFJ24vNYgxuajUFQo17nURTVvCosGr"
     },
     {
       "id": "kk-dcc2f8fb743dc680",
@@ -1141,14 +1155,14 @@
       "eligibilityLabel": "Şartlı Uygun",
       "eligibilityNote": "Mesleki sertifika, fiziki yeterlilik veya ek değerlendirme şartı bulunabilir.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=RsKkEdo5xLNc6hWNVM1DVYfNf6h5R4LfCSnvQHaMGw2ncDlBdjVqbz3SvV55XVJoLcKu62L6Sy0w4G%2fNZUYoNnlOa0RX7vcA237RJwKiITsCaugzENDEYd%2f1uRe8kWOB",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=P8n2rT25qpu2By4rE5F2T44vIYmCx0sO5fuyXCkbe21uO8YMo4DnL1ArwDNZMLhc1Q07LP0VRAFc%2bcjAH%2bbKo52gbJgqYoH6MjX5GQ3rACfgyX%2fNUPpwkNAiG%2beyd1jG",
       "requirements": [
         "Başvuru dönemi: 22 Aralık – 28 Aralık",
         "İstihdam türü: Kamu İşçisi",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=RsKkEdo5xLNc6hWNVM1DVYfNf6h5R4LfCSnvQHaMGw2ncDlBdjVqbz3SvV55XVJoLcKu62L6Sy0w4G%2fNZUYoNnlOa0RX7vcA237RJwKiITsCaugzENDEYd%2f1uRe8kWOB"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=P8n2rT25qpu2By4rE5F2T44vIYmCx0sO5fuyXCkbe21uO8YMo4DnL1ArwDNZMLhc1Q07LP0VRAFc%2bcjAH%2bbKo52gbJgqYoH6MjX5GQ3rACfgyX%2fNUPpwkNAiG%2beyd1jG"
     },
     {
       "id": "sbb-e4328bf67316f0ce",
@@ -1173,14 +1187,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=j3l%2bxcdH5OpbHu%2fcOI89%2bW5fXfBLVLXX69Kn8iSPz5W7pmzc0xGVGOmgnlkq3ESgoj%2b%2bQ2ZDn067JjXGKaeIfULvX0L0PIOwoXBO6pXkX7mEQoBT3AlqoAH6dcwCAsig",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Hk4RtwqELBB6%2bi%2bXm3XB1ZES3odqon%2b3KYbyXXKkSPpBg8ujKy1oPQtPqxx15Yvfq%2f331bIHMK3U8So3SHAHZLZoOAr37HWxzNUxpepm951Jltf%2fG3exvVUGgM1XiPxF",
       "requirements": [
         "Başvuru dönemi: 22 Aralık – 28 Aralık",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=j3l%2bxcdH5OpbHu%2fcOI89%2bW5fXfBLVLXX69Kn8iSPz5W7pmzc0xGVGOmgnlkq3ESgoj%2b%2bQ2ZDn067JjXGKaeIfULvX0L0PIOwoXBO6pXkX7mEQoBT3AlqoAH6dcwCAsig"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Hk4RtwqELBB6%2bi%2bXm3XB1ZES3odqon%2b3KYbyXXKkSPpBg8ujKy1oPQtPqxx15Yvfq%2f331bIHMK3U8So3SHAHZLZoOAr37HWxzNUxpepm951Jltf%2fG3exvVUGgM1XiPxF"
     },
     {
       "id": "sbb-d5e62c666d9b663d",
@@ -1205,14 +1219,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=bJltmCOZnAYtiJHfkrweqsy09ih2k5UedFri6aL2aKUXAF1CGzX%2bdI%2fbya2jyO0FtwCsQhP5oHlAW9sLamAyjvCHCOfMoPqdej2l1YHyQCTJ7D4cKPj9FRXP9QO4n5Vr",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=SURcKGda4JMx0L%2fI7w7Ao4KouFCUmq7ESlx77kCF8SrVRJR6EUVunbyAJlPFlnnu4Cxhh3aLjynMytOIevDbjkLAX%2b4jYtZIQBRFd7g8DGMiOgkCxqbtuP10pcJyPQ%2bM",
       "requirements": [
         "Başvuru dönemi: 22 Aralık – 29 Aralık",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=bJltmCOZnAYtiJHfkrweqsy09ih2k5UedFri6aL2aKUXAF1CGzX%2bdI%2fbya2jyO0FtwCsQhP5oHlAW9sLamAyjvCHCOfMoPqdej2l1YHyQCTJ7D4cKPj9FRXP9QO4n5Vr"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=SURcKGda4JMx0L%2fI7w7Ao4KouFCUmq7ESlx77kCF8SrVRJR6EUVunbyAJlPFlnnu4Cxhh3aLjynMytOIevDbjkLAX%2b4jYtZIQBRFd7g8DGMiOgkCxqbtuP10pcJyPQ%2bM"
     },
     {
       "id": "sbb-1653769377ead9b3",
@@ -1237,14 +1251,14 @@
       "eligibilityLabel": "Şartları İncele",
       "eligibilityNote": "Özel bölüm, dil/sınav veya yaş kriterleri içerebilir; başvuru kılavuzunu kontrol edin.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Jz0lYXUqL2VM71x7q%2bRGyYQbZWRdaJTolr85fbcerNLUX0JrNEjcS4djVCy464R4r%2f0%2fS8tuvdTosbJuVG0AvmByWuIUQsScOO0UN94Jyf3AyESS%2bvMcSfsv6%2bJLgCcJ",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=mZ2mfrlLXunkCkKJwtNxAU6l99wjb4GxGoRFpsLiZnHUx5WTDBmpz8B2cT%2fpQfqAFfRQkT0Fi70w5SNcrtrvCGpagNZ3y4L8jhgRUsL6fL9E8E%2bBaADzOV1IUEZkigT5",
       "requirements": [
         "Başvuru dönemi: 28 Aralık – 15 Ocak",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": true,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Jz0lYXUqL2VM71x7q%2bRGyYQbZWRdaJTolr85fbcerNLUX0JrNEjcS4djVCy464R4r%2f0%2fS8tuvdTosbJuVG0AvmByWuIUQsScOO0UN94Jyf3AyESS%2bvMcSfsv6%2bJLgCcJ"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=mZ2mfrlLXunkCkKJwtNxAU6l99wjb4GxGoRFpsLiZnHUx5WTDBmpz8B2cT%2fpQfqAFfRQkT0Fi70w5SNcrtrvCGpagNZ3y4L8jhgRUsL6fL9E8E%2bBaADzOV1IUEZkigT5"
     },
     {
       "id": "kk-9b21a08171faebf5",
@@ -1301,14 +1315,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=AtTcGLrR1wZVKfa9WEBDzQKGGaCze886K8WxC9gFSCZVkbnhjtkGLcv%2fYDN%2bvrK5wk%2fKNJ1W9rd9ag3PSQ1nAh6xwMq47qxr1EXVcQ3mb8BKa71AztECEj8I%2bdEiCpWn",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=3%2f1PZZIw59AzuRC2cWzF9nKdHGoIVgfVgmn972C7W3DKYa8w6PVFteeFyf1SHnCTg3e7U92OjfYaROZuEfKTdh0Z1u9JZKrx4batBee2u6nxiWgml1XYH%2br%2fLddipIXH",
       "requirements": [
         "Başvuru dönemi: 21 Aralık – 31 Aralık",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=AtTcGLrR1wZVKfa9WEBDzQKGGaCze886K8WxC9gFSCZVkbnhjtkGLcv%2fYDN%2bvrK5wk%2fKNJ1W9rd9ag3PSQ1nAh6xwMq47qxr1EXVcQ3mb8BKa71AztECEj8I%2bdEiCpWn"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=3%2f1PZZIw59AzuRC2cWzF9nKdHGoIVgfVgmn972C7W3DKYa8w6PVFteeFyf1SHnCTg3e7U92OjfYaROZuEfKTdh0Z1u9JZKrx4batBee2u6nxiWgml1XYH%2br%2fLddipIXH"
     },
     {
       "id": "sbb-4c4db1e20c1da74e",
@@ -1333,14 +1347,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=xPgMYjEB8icECEaTd8mrQNeRvANAKmfGJKekAp059LwVk5HzFfrIU1ffaJvf4movCBU6D82a1D6LWiIia8XiseINZrSE785A%2bIYYwKLX4tLYAS2PVKAu%2fwnKdZNM1y9U",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=fL8%2brm9wMdONVp9C9s99Sq1AOmMItcCMW6NVbtbBsXzpY%2bUKKL3kU2xH9%2b90Xye%2fSAzM7%2bIKZeJFteM4m7At8mmHzrdPk%2fjS5rbKUB1DzoHbd82jcnOy7VIBhoMB3CMa",
       "requirements": [
         "Başvuru dönemi: 21 Aralık – 4 Ocak",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=xPgMYjEB8icECEaTd8mrQNeRvANAKmfGJKekAp059LwVk5HzFfrIU1ffaJvf4movCBU6D82a1D6LWiIia8XiseINZrSE785A%2bIYYwKLX4tLYAS2PVKAu%2fwnKdZNM1y9U"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=fL8%2brm9wMdONVp9C9s99Sq1AOmMItcCMW6NVbtbBsXzpY%2bUKKL3kU2xH9%2b90Xye%2fSAzM7%2bIKZeJFteM4m7At8mmHzrdPk%2fjS5rbKUB1DzoHbd82jcnOy7VIBhoMB3CMa"
     },
     {
       "id": "sbb-c08612c1629fa6f7",
@@ -1365,14 +1379,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2fnfgJ5iD2pY10MtYv%2bTQyj32f98dP2200gDc7ebGbyxiujLy2fAQdtzRxg4A%2bhq746yE%2f73vHqY1cWuhdUDKRgblBvc%2bkAI99crlHiwh4m%2fTX4r6%2fZ6T%2b43GS4zvlPjl",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=z2dofjpzGAr9ZId0j4Q2wOT5SBI6de4og%2bfNCJfIf18mTHwdrnZiBpqgiIsPp2PyVLkoPL6BnmMxJyqOKKq4H5Fc9X9Fr6hkxUQZ5FHMh4K5naDcwXV%2ffVtq%2bJMvsWv9",
       "requirements": [
         "Başvuru dönemi: 21 Aralık – 4 Ocak",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2fnfgJ5iD2pY10MtYv%2bTQyj32f98dP2200gDc7ebGbyxiujLy2fAQdtzRxg4A%2bhq746yE%2f73vHqY1cWuhdUDKRgblBvc%2bkAI99crlHiwh4m%2fTX4r6%2fZ6T%2b43GS4zvlPjl"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=z2dofjpzGAr9ZId0j4Q2wOT5SBI6de4og%2bfNCJfIf18mTHwdrnZiBpqgiIsPp2PyVLkoPL6BnmMxJyqOKKq4H5Fc9X9Fr6hkxUQZ5FHMh4K5naDcwXV%2ffVtq%2bJMvsWv9"
     },
     {
       "id": "sbb-949f50f1098c614c",
@@ -1397,14 +1411,14 @@
       "eligibilityLabel": "Şartlı Uygun",
       "eligibilityNote": "Mesleki sertifika, fiziki yeterlilik veya ek değerlendirme şartı bulunabilir.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=y1I50214jmFL6AHkBfwL1i39liIrUlL8wJJr53mYVHLmpISWyjXHycrgRuZ1WkurLjZqJ89tn6rGQOslDEGw57nsdtyGY59qhq98cRaFQVZT0f9w88C9YPPNfQ7lSCRR",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=OvX9fcIlXHjSTMVIpnY%2bsc%2fpDzQDXP6sJkqv6VGJ2djQ1%2b1sGBT3h6biI3nNXWN%2fYfWcwGqL%2fCOZcK4k7X1lj2ao9XdpFRE86yARh0AqiIyDOEac9BIQObggIQyICz8M",
       "requirements": [
         "Başvuru dönemi: 28 Aralık – 11 Ocak",
         "İstihdam türü: Kamu İşçisi",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=y1I50214jmFL6AHkBfwL1i39liIrUlL8wJJr53mYVHLmpISWyjXHycrgRuZ1WkurLjZqJ89tn6rGQOslDEGw57nsdtyGY59qhq98cRaFQVZT0f9w88C9YPPNfQ7lSCRR"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=OvX9fcIlXHjSTMVIpnY%2bsc%2fpDzQDXP6sJkqv6VGJ2djQ1%2b1sGBT3h6biI3nNXWN%2fYfWcwGqL%2fCOZcK4k7X1lj2ao9XdpFRE86yARh0AqiIyDOEac9BIQObggIQyICz8M"
     },
     {
       "id": "kk-4dd46f3060a14a51",
@@ -1621,14 +1635,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=vAnllSeRMERX0HJUEHod4tS60DMUq9lTkid6MBX7uKOrH57SSj9GOzqVCM4vyzr4M4NdfdO81zztqeN07gBqCZDYCMd9cQ14gISMbKm%2f9hFa2qGQQz8tZ64r9E%2bzHUKZ",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=6EtQNVQAIAEF%2f1NK3Yyra4r3CcGCm6g8a7WZWOG3FCkh8qBp01wuOOOIqvJKXvkgQAnCllAAe1cVeIQ3n%2bIHASMf5%2bve%2bnaUZrtj3LKr224SyxfHGQlMQuV7FUy7Efsg",
       "requirements": [
         "Başvuru dönemi: 23 Aralık – 28 Aralık",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=vAnllSeRMERX0HJUEHod4tS60DMUq9lTkid6MBX7uKOrH57SSj9GOzqVCM4vyzr4M4NdfdO81zztqeN07gBqCZDYCMd9cQ14gISMbKm%2f9hFa2qGQQz8tZ64r9E%2bzHUKZ"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=6EtQNVQAIAEF%2f1NK3Yyra4r3CcGCm6g8a7WZWOG3FCkh8qBp01wuOOOIqvJKXvkgQAnCllAAe1cVeIQ3n%2bIHASMf5%2bve%2bnaUZrtj3LKr224SyxfHGQlMQuV7FUy7Efsg"
     },
     {
       "id": "sbb-14ff4ec6c41e9f4e",
@@ -1653,14 +1667,14 @@
       "eligibilityLabel": "Şartlı Uygun",
       "eligibilityNote": "Mesleki sertifika, fiziki yeterlilik veya ek değerlendirme şartı bulunabilir.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=o53EcslXNbxq4DTaJ4wyImEkKqB4LvlHcpTnOk7KIgx%2b76YrS0XbTruZCiaEcCVu2IqIXu8BUQjjZ2WrzmOxlj2A2e9rLLnxBzmHz9SFHuYD1ZsIPi9oDfeIcbNEqxEU",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2bQVDPP8tEp3VIy%2bHLKIT%2fcjdEMPXKDaFYZ5nEZyUWzvdvpIU8k7eOlQVYOvHrKYWzHGLmO1v3GVhAz8ExfThp%2f1NunpPtVTanIfRuHdjI6YSy9bWdzwuwHOoIPxPA31U",
       "requirements": [
         "Başvuru dönemi: 21 Aralık – 27 Aralık",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=o53EcslXNbxq4DTaJ4wyImEkKqB4LvlHcpTnOk7KIgx%2b76YrS0XbTruZCiaEcCVu2IqIXu8BUQjjZ2WrzmOxlj2A2e9rLLnxBzmHz9SFHuYD1ZsIPi9oDfeIcbNEqxEU"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2bQVDPP8tEp3VIy%2bHLKIT%2fcjdEMPXKDaFYZ5nEZyUWzvdvpIU8k7eOlQVYOvHrKYWzHGLmO1v3GVhAz8ExfThp%2f1NunpPtVTanIfRuHdjI6YSy9bWdzwuwHOoIPxPA31U"
     },
     {
       "id": "sbb-2c701014e603b64c",
@@ -1685,14 +1699,14 @@
       "eligibilityLabel": "Şartları İncele",
       "eligibilityNote": "Özel bölüm, dil/sınav veya yaş kriterleri içerebilir; başvuru kılavuzunu kontrol edin.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=5NrJFRfddX8DFerHBcnhyQnDDXV1jwcw5jN7cFUTbuKhsvqvUz7tabXRibez442TOe7nYosZ6ai1XX7qY7uVsj%2f3FZFqYFBjDe7UjJr2qBoJE6T78botQRJKOdCqhv6V",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=1WA59ApjL%2bFlCqoTteoqsXguxQ8Qi1TpYv9li2EtpZXkpDjlCEcPqBv26tkzL%2fJmiepoH%2fN9DB7FsYGZaP40s77dd%2bok%2bvKNdFw1VtSPz1HUeHljHnUa23ZZXNLc7Vx9",
       "requirements": [
         "Başvuru dönemi: 4 Ocak – 15 Ocak",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": true,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=5NrJFRfddX8DFerHBcnhyQnDDXV1jwcw5jN7cFUTbuKhsvqvUz7tabXRibez442TOe7nYosZ6ai1XX7qY7uVsj%2f3FZFqYFBjDe7UjJr2qBoJE6T78botQRJKOdCqhv6V"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=1WA59ApjL%2bFlCqoTteoqsXguxQ8Qi1TpYv9li2EtpZXkpDjlCEcPqBv26tkzL%2fJmiepoH%2fN9DB7FsYGZaP40s77dd%2bok%2bvKNdFw1VtSPz1HUeHljHnUa23ZZXNLc7Vx9"
     },
     {
       "id": "sbb-9352cba142f7347c",
@@ -1717,14 +1731,14 @@
       "eligibilityLabel": "Şartları İncele",
       "eligibilityNote": "Özel bölüm, dil/sınav veya yaş kriterleri içerebilir; başvuru kılavuzunu kontrol edin.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=fVE85ZD8W6xvwuX09Efm9i8oAdcfOwEOCBZTw44ZPqb7ATZYGkXd7RUDBcfBxtxg62yChGoJMjYmRrRAxxGR3veeL5PRATAcNrzQNIqZL7bPDVWqIcb4PsNPxLciX9yz",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=1nvDS7cGA8e6gEK0zUKJybvUARF%2bfoRmXBID8i0YVSMRc4GOxY5sDVrAHIoz4vl8cDhidCzeGPztr6pGR2LbSXRUU0WsRwT7IR4o0vFCBMiGFgLaBs4Hy7MOLtOEZhRU",
       "requirements": [
         "Başvuru dönemi: 17 Aralık – 27 Aralık",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": true,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=fVE85ZD8W6xvwuX09Efm9i8oAdcfOwEOCBZTw44ZPqb7ATZYGkXd7RUDBcfBxtxg62yChGoJMjYmRrRAxxGR3veeL5PRATAcNrzQNIqZL7bPDVWqIcb4PsNPxLciX9yz"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=1nvDS7cGA8e6gEK0zUKJybvUARF%2bfoRmXBID8i0YVSMRc4GOxY5sDVrAHIoz4vl8cDhidCzeGPztr6pGR2LbSXRUU0WsRwT7IR4o0vFCBMiGFgLaBs4Hy7MOLtOEZhRU"
     },
     {
       "id": "sbb-d44d46ad6b967839",
@@ -1749,14 +1763,14 @@
       "eligibilityLabel": "Şartları İncele",
       "eligibilityNote": "Özel bölüm, dil/sınav veya yaş kriterleri içerebilir; başvuru kılavuzunu kontrol edin.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=eHWH%2f%2fAiNVzxaLsWLmYN%2fSBoa3A3vj8khDYbJ4q1b5lAtRqmrdkA3Zyl2clHKLz6gXiQDcKH1d4LO192dyFCvfhuvWF8DKzc5fvQJcmHMCrWfmNcGhnnrzZtYOvkgfP4",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=2ha1yhPgU0gc4N7AJmYdBfHyOho3c6p6MLeb3fanRnI5QVXoYFyn5dY8YAjorACw0sn%2ft1XSdFec3GFsu8n3WDPp9s7UztmRUv7rSLZIwThX87wHnG8EE2ov9E0r6oI5",
       "requirements": [
         "Başvuru dönemi: 17 Aralık – 4 Ocak",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": true,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=eHWH%2f%2fAiNVzxaLsWLmYN%2fSBoa3A3vj8khDYbJ4q1b5lAtRqmrdkA3Zyl2clHKLz6gXiQDcKH1d4LO192dyFCvfhuvWF8DKzc5fvQJcmHMCrWfmNcGhnnrzZtYOvkgfP4"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=2ha1yhPgU0gc4N7AJmYdBfHyOho3c6p6MLeb3fanRnI5QVXoYFyn5dY8YAjorACw0sn%2ft1XSdFec3GFsu8n3WDPp9s7UztmRUv7rSLZIwThX87wHnG8EE2ov9E0r6oI5"
     },
     {
       "id": "sbb-04316671c283add9",
@@ -1781,14 +1795,14 @@
       "eligibilityLabel": "Şartları İncele",
       "eligibilityNote": "Özel bölüm, dil/sınav veya yaş kriterleri içerebilir; başvuru kılavuzunu kontrol edin.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=hpuijLgzHhWY4q%2bg0kURQdIK5RqvHReOzeG%2bJQLn4YgDpOAO%2f5A9fOMLWj1PTpSaCht5DYozMWaCWMaeubeRPYB7jaHgWGrv9arFH%2fCUe33%2bvtuEuV%2bWZv%2fjf5Rmu58X",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Kn334C2UklO6GlFEHHgCXBeOj5rG4J%2bb211kJ%2bo2kFeGNF5GtyaJcQxx4Iv3yurnX%2fzAga42afwk0MAncXtdK51R6oTDVftMLOuKaI3YUsWWmMRxOZKIBwCxnWQWBXL0",
       "requirements": [
         "Başvuru dönemi: 1 Mart – 12 Mart",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": true,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=hpuijLgzHhWY4q%2bg0kURQdIK5RqvHReOzeG%2bJQLn4YgDpOAO%2f5A9fOMLWj1PTpSaCht5DYozMWaCWMaeubeRPYB7jaHgWGrv9arFH%2fCUe33%2bvtuEuV%2bWZv%2fjf5Rmu58X"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Kn334C2UklO6GlFEHHgCXBeOj5rG4J%2bb211kJ%2bo2kFeGNF5GtyaJcQxx4Iv3yurnX%2fzAga42afwk0MAncXtdK51R6oTDVftMLOuKaI3YUsWWmMRxOZKIBwCxnWQWBXL0"
     },
     {
       "id": "sbb-7789137942fc6735",
@@ -1813,14 +1827,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Ua7jkcwv4ezXQKtRvdAEWiH3378sbw9l3sHuEuP07Z2SWkYXekQ5J1bS1pyA%2bhN6rf8DU8XVlnZle%2bJJN%2bGuARBfLBCkY1eqMJuuQEBNXEbMApLOSyRPmfe94XPxcYc7",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=jqrx1JNvKqYNrPEn85U7RuzMFbpbS3BQXLNHjWKlszlqftE26CprUm5f6K8Vwfs1qRknAUtNPbx7V4b3wHVFX%2fYIxa9Q6uO97YaZXtoWc%2bVrFugsosuW1y7GyvzLS%2f11",
       "requirements": [
         "Başvuru dönemi: 15 Mart – 19 Mart",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Ua7jkcwv4ezXQKtRvdAEWiH3378sbw9l3sHuEuP07Z2SWkYXekQ5J1bS1pyA%2bhN6rf8DU8XVlnZle%2bJJN%2bGuARBfLBCkY1eqMJuuQEBNXEbMApLOSyRPmfe94XPxcYc7"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=jqrx1JNvKqYNrPEn85U7RuzMFbpbS3BQXLNHjWKlszlqftE26CprUm5f6K8Vwfs1qRknAUtNPbx7V4b3wHVFX%2fYIxa9Q6uO97YaZXtoWc%2bVrFugsosuW1y7GyvzLS%2f11"
     },
     {
       "id": "osym-3c744dab3611c0ab",
@@ -1941,14 +1955,14 @@
       "eligibilityLabel": "Şartları İncele",
       "eligibilityNote": "Özel bölüm, dil/sınav veya yaş kriterleri içerebilir; başvuru kılavuzunu kontrol edin.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=raqvPrt56IKnT2FZ1e4oiG7ptj0%2b6K%2f0G3PGzTP1cgJsSQYWez9I7xnNPUZvLDxVjLz0zR2%2bDz5eD6412bbjJsmxg58MrbJSXDAqH7zsu%2b47EcSyI2t75oSGK3oj2ReW",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Hf5VkkLAs3PDBI8T%2bf39pPCw48LJfijbgEnP9Jw%2b0%2bVm7CTtNCgpdMPgCwfECJNY3PEco4U%2bJFnGr0GnbAWiAhmWUlxCYtQXhXnlYLT2Cbd41rN%2fKmyV6dPQ0X0a7823",
       "requirements": [
         "Başvuru dönemi: 18 Aralık – 28 Aralık",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": true,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=raqvPrt56IKnT2FZ1e4oiG7ptj0%2b6K%2f0G3PGzTP1cgJsSQYWez9I7xnNPUZvLDxVjLz0zR2%2bDz5eD6412bbjJsmxg58MrbJSXDAqH7zsu%2b47EcSyI2t75oSGK3oj2ReW"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Hf5VkkLAs3PDBI8T%2bf39pPCw48LJfijbgEnP9Jw%2b0%2bVm7CTtNCgpdMPgCwfECJNY3PEco4U%2bJFnGr0GnbAWiAhmWUlxCYtQXhXnlYLT2Cbd41rN%2fKmyV6dPQ0X0a7823"
     },
     {
       "id": "sbb-7b91fda8f1476afa",
@@ -1973,14 +1987,14 @@
       "eligibilityLabel": "Şartları İncele",
       "eligibilityNote": "Özel bölüm, dil/sınav veya yaş kriterleri içerebilir; başvuru kılavuzunu kontrol edin.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=5m2dsAO3%2bD3Xvi7JXGgm1AEt8Id5dXSWl2DaH3Q%2bQbrbSMDKUjAHuuu3sUq8t0nf3tSpBB9uUzcXZefsyCxUCGGFkBywXtBhI8VPCNJo4RXoVcosC%2fXWz5wyiOY2cZYJ",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=cl%2b1b702OyeQmNuvaPU4wdCiZgVFcIvmAQePAgquoX%2falpCMf33bvGx%2fsSc2RvN6Ly8lXBnHQTxU2dQazGAqUvGgeX%2fJj6bzo50gfaYb%2fo0QRoqDFf8R%2fBl0WpQPxDxP",
       "requirements": [
         "Başvuru dönemi: 18 Aralık – 28 Aralık",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": true,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=5m2dsAO3%2bD3Xvi7JXGgm1AEt8Id5dXSWl2DaH3Q%2bQbrbSMDKUjAHuuu3sUq8t0nf3tSpBB9uUzcXZefsyCxUCGGFkBywXtBhI8VPCNJo4RXoVcosC%2fXWz5wyiOY2cZYJ"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=cl%2b1b702OyeQmNuvaPU4wdCiZgVFcIvmAQePAgquoX%2falpCMf33bvGx%2fsSc2RvN6Ly8lXBnHQTxU2dQazGAqUvGgeX%2fJj6bzo50gfaYb%2fo0QRoqDFf8R%2fBl0WpQPxDxP"
     },
     {
       "id": "sbb-228609b27df9c040",
@@ -2005,14 +2019,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Vi9Hwm5063Uc3MrU89qoyoXoam8rtMx7H%2bPx9jk7do3%2b6o679Sx5fhqSHcJmXhEy7QH6q2sfGiePJomUZ%2f8u8Fot2K0MJ2k0MLFKawoNjBp2o4ZpfSV63%2bpxe3PkGaU%2f",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=MlGzAOen%2bqN9yZxIC2RniyAiYpNSzYsAG7IGzLxN%2fEDTJz%2bQW5gvlpknkyknOO71eeWD0mSYunh0cAlF%2fR0UTDdpOnT6kqR0ICHpS7mQXpx%2f%2fw9%2bAhOSTBE8vXZoe2JB",
       "requirements": [
         "Başvuru dönemi: 18 Aralık – 28 Aralık",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Vi9Hwm5063Uc3MrU89qoyoXoam8rtMx7H%2bPx9jk7do3%2b6o679Sx5fhqSHcJmXhEy7QH6q2sfGiePJomUZ%2f8u8Fot2K0MJ2k0MLFKawoNjBp2o4ZpfSV63%2bpxe3PkGaU%2f"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=MlGzAOen%2bqN9yZxIC2RniyAiYpNSzYsAG7IGzLxN%2fEDTJz%2bQW5gvlpknkyknOO71eeWD0mSYunh0cAlF%2fR0UTDdpOnT6kqR0ICHpS7mQXpx%2f%2fw9%2bAhOSTBE8vXZoe2JB"
     },
     {
       "id": "sbb-99f175f7258aa359",
@@ -2037,14 +2051,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=jvEq%2fniEASqBnfc2yZ9dnrpP8otKsdD7VrcGSXdAwMsGAMibnAlsPbhPkJjk%2fRGxt12ph3wJSd%2fcs2rnTgQTDdJAmtYE3HBohiDe7mbB4rkFMnShuR2cSVD%2ftKYKiVeU",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=IU7%2f7ILx7qgUa1YFYWg6CKsC%2bKpxOwOsXPi5VgoZqDGh70isC5frSBkm7iwbCQnRFvcNKoM22Z2Df3RNR1SbWxQalCznxJYrBIHnUc0C4RDncix7jifzLu5vketGlGLq",
       "requirements": [
         "Başvuru dönemi: 25 Ocak – 27 Ocak",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=jvEq%2fniEASqBnfc2yZ9dnrpP8otKsdD7VrcGSXdAwMsGAMibnAlsPbhPkJjk%2fRGxt12ph3wJSd%2fcs2rnTgQTDdJAmtYE3HBohiDe7mbB4rkFMnShuR2cSVD%2ftKYKiVeU"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=IU7%2f7ILx7qgUa1YFYWg6CKsC%2bKpxOwOsXPi5VgoZqDGh70isC5frSBkm7iwbCQnRFvcNKoM22Z2Df3RNR1SbWxQalCznxJYrBIHnUc0C4RDncix7jifzLu5vketGlGLq"
     },
     {
       "id": "sbb-e8c2371972987d3c",
@@ -2069,14 +2083,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=li5fXpE9lKV60xk2u7C7nwVqi6iuBsUrFrVx7utKRXjJYeK%2bW7pvUR%2be3aXIEf8Q%2fh1OP4DGnUi%2fbaY4WyMZ971JLGSeRASnVtB9Kyjt9P%2fsifDloVrD85Ij47SdGNFW",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=BFsDF2VEOLHUS2oHbyHIzml712R2ofzTUe%2fERf05j1ozh4eHwolTff60due5nFVG32U3xUrqDQETl2aMbXYj3YVem%2fY6AH5r1VMkH1L5lWvaqN12GXpnUI2wf0RRzTEJ",
       "requirements": [
         "Başvuru dönemi: 25 Ocak – 29 Ocak",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=li5fXpE9lKV60xk2u7C7nwVqi6iuBsUrFrVx7utKRXjJYeK%2bW7pvUR%2be3aXIEf8Q%2fh1OP4DGnUi%2fbaY4WyMZ971JLGSeRASnVtB9Kyjt9P%2fsifDloVrD85Ij47SdGNFW"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=BFsDF2VEOLHUS2oHbyHIzml712R2ofzTUe%2fERf05j1ozh4eHwolTff60due5nFVG32U3xUrqDQETl2aMbXYj3YVem%2fY6AH5r1VMkH1L5lWvaqN12GXpnUI2wf0RRzTEJ"
     },
     {
       "id": "sbb-1d729d8e2cf7429a",
@@ -2101,14 +2115,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KpVS85%2bWtS%2fQiTdw95F938grHyX5F9VeJsfkm4hgCrGMk5v84r5Jha5hCxkHEhftv720brw3%2bKt5cpofG913vQ%2fYO8RGKOdtiSIwsF7bN6%2bEha7tQGAmz%2ft6xHoQuYrd",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=XzuOcA9uc7orkirtejUybybokJqZbZwHDztm5TPgRGKnCCOa0arlEY2GGhlfeeyV71UUc%2f8onRxYw4M%2fuYdGoKFhDRdn8R%2bRCES8VXhygG8mQWA7jCWIfJ3lb2gltRVE",
       "requirements": [
         "Başvuru dönemi: 9 Şubat – 11 Şubat",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KpVS85%2bWtS%2fQiTdw95F938grHyX5F9VeJsfkm4hgCrGMk5v84r5Jha5hCxkHEhftv720brw3%2bKt5cpofG913vQ%2fYO8RGKOdtiSIwsF7bN6%2bEha7tQGAmz%2ft6xHoQuYrd"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=XzuOcA9uc7orkirtejUybybokJqZbZwHDztm5TPgRGKnCCOa0arlEY2GGhlfeeyV71UUc%2f8onRxYw4M%2fuYdGoKFhDRdn8R%2bRCES8VXhygG8mQWA7jCWIfJ3lb2gltRVE"
     },
     {
       "id": "sbb-0f9d335ce8848a9a",
@@ -2133,14 +2147,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=tps%2fKEEmM5Z%2f4gnWiZBi22wJRpZNGTtMR7X3Unz3KjGlfpcqqALzlEGxMtw3dBWOS%2fGVJpghW7hT3hPWIM1eazM2kMOe3VkRUQEJRYIcnxWrYrtRj4gog7tW0rfoZrdr",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=hmrcYaLLd%2byqmn1lpCywUJnu180MXrAkWmrsaICWwR6cO1Ngpco3EQ2LBirtUieEeihekpQhVThl%2bwHDXm5x46Iy%2f%2f4iOZ5Eaa%2bYwui4Hvk1ILpHbbF4bY3d0w0%2fGnX7",
       "requirements": [
         "Başvuru dönemi: 15 Şubat – 19 Şubat",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=tps%2fKEEmM5Z%2f4gnWiZBi22wJRpZNGTtMR7X3Unz3KjGlfpcqqALzlEGxMtw3dBWOS%2fGVJpghW7hT3hPWIM1eazM2kMOe3VkRUQEJRYIcnxWrYrtRj4gog7tW0rfoZrdr"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=hmrcYaLLd%2byqmn1lpCywUJnu180MXrAkWmrsaICWwR6cO1Ngpco3EQ2LBirtUieEeihekpQhVThl%2bwHDXm5x46Iy%2f%2f4iOZ5Eaa%2bYwui4Hvk1ILpHbbF4bY3d0w0%2fGnX7"
     },
     {
       "id": "kk-92c5b3e29549187c",
@@ -2197,14 +2211,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KDaJlUNwsZzRUswKHfa7iWI6XGBMxii4hIVGndVF9wrRGR8S2VIm1%2bHbuaHaZNwSt0Z58ynFCpgz1WgRyk6XNv3uCDMnbhhAkUcc33sRq3F8Gzp6rySYqiqSYh1K96EC",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=nAUbEThqmu%2fGuDmQyqMO4bgVHCfT8C1vpWHAWtsVvUx1F5r0SngENE%2f6rKHlOnxZNEi9FQkdiZQ0JydSc1tNoVWLFHwqvrO8g7t9jdRt%2f7yvV0wH764ofRZq1u5gTNlx",
       "requirements": [
         "Başvuru dönemi: 15 Aralık – 29 Aralık",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KDaJlUNwsZzRUswKHfa7iWI6XGBMxii4hIVGndVF9wrRGR8S2VIm1%2bHbuaHaZNwSt0Z58ynFCpgz1WgRyk6XNv3uCDMnbhhAkUcc33sRq3F8Gzp6rySYqiqSYh1K96EC"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=nAUbEThqmu%2fGuDmQyqMO4bgVHCfT8C1vpWHAWtsVvUx1F5r0SngENE%2f6rKHlOnxZNEi9FQkdiZQ0JydSc1tNoVWLFHwqvrO8g7t9jdRt%2f7yvV0wH764ofRZq1u5gTNlx"
     },
     {
       "id": "sbb-c99d2c6b52cf3aeb",
@@ -2229,14 +2243,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KTaOzPIXndf0%2feuVMItCIHzqnqId0ij4iSJXHX7cvHXMNkLHLphMzdlpLjJwP%2bNIlI6SNXYfdQYMdL8b63ymdQxqOdxb%2ffSo%2fC1LhEDtDpQ66cqSvLOvqKW8If1t%2fkzR",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=7SwYmjy0VdPoKBKlZVjnLbHtvyWNgYdU3A9Q5VUEbKemJmsNdYaGMQ10Z%2bkfU9IHI06nCoLR8z2A7t3H83XeqOyWM6hIsyWASrU0I3iiZBTq%2fU0K0GTxdSmnL0aPIdO%2f",
       "requirements": [
         "Başvuru dönemi: 15 Aralık – 29 Aralık",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KTaOzPIXndf0%2feuVMItCIHzqnqId0ij4iSJXHX7cvHXMNkLHLphMzdlpLjJwP%2bNIlI6SNXYfdQYMdL8b63ymdQxqOdxb%2ffSo%2fC1LhEDtDpQ66cqSvLOvqKW8If1t%2fkzR"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=7SwYmjy0VdPoKBKlZVjnLbHtvyWNgYdU3A9Q5VUEbKemJmsNdYaGMQ10Z%2bkfU9IHI06nCoLR8z2A7t3H83XeqOyWM6hIsyWASrU0I3iiZBTq%2fU0K0GTxdSmnL0aPIdO%2f"
     },
     {
       "id": "sbb-f5c111b1c311a733",
@@ -2261,14 +2275,14 @@
       "eligibilityLabel": "Şartları İncele",
       "eligibilityNote": "Özel bölüm, dil/sınav veya yaş kriterleri içerebilir; başvuru kılavuzunu kontrol edin.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=LQ%2b%2f0tjMi7LOCGybL8DKCXQvfv1AbwHONenutByWMO%2bzXHB4saoB8w2Po%2bS7EZEHyS19cQvHgj67pKx3nTpAlm24fX5vRfVoJne%2fU4PBo3RBhu%2bl8E1Q7LIQrfvJEkmA",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=XlIQke380tHSCXooodkwdcEb2u1%2fxIOA1WGcliMCSY0YeT4%2bnqEKGAqLj0Y901qi%2fC6pw8e56KCSo0eQVamIXwtp7%2bHTdDmKYClyOVLBcvEizddqjyIoIr1kNA6H1305",
       "requirements": [
         "Başvuru dönemi: 15 Aralık – 29 Aralık",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": true,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=LQ%2b%2f0tjMi7LOCGybL8DKCXQvfv1AbwHONenutByWMO%2bzXHB4saoB8w2Po%2bS7EZEHyS19cQvHgj67pKx3nTpAlm24fX5vRfVoJne%2fU4PBo3RBhu%2bl8E1Q7LIQrfvJEkmA"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=XlIQke380tHSCXooodkwdcEb2u1%2fxIOA1WGcliMCSY0YeT4%2bnqEKGAqLj0Y901qi%2fC6pw8e56KCSo0eQVamIXwtp7%2bHTdDmKYClyOVLBcvEizddqjyIoIr1kNA6H1305"
     },
     {
       "id": "sbb-616f67b7fde43926",
@@ -2293,14 +2307,14 @@
       "eligibilityLabel": "Şartları İncele",
       "eligibilityNote": "Özel bölüm, dil/sınav veya yaş kriterleri içerebilir; başvuru kılavuzunu kontrol edin.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=JH%2bqGrYUloz673tEdRLTPosrhO6wECP2fjhXMyoW7y%2fqGzm%2bPeOG8kBYDdzsVBEzHDIna%2bZtidFKanyah6pu4FU7h1U6Dq1p%2bSBbNoCMJIUoTwrTGyyK5N1rcsWn4jSo",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=BlhNv6f0K08atv%2bhpk0MvlGEkNLKCpYB5X6FeVwt2gRIw4GjGLHcaHIJ9PRCI8b8FjXv3NfkYZdsm5hzYzGzMs9qfv%2fJfjyzewZINcMKD1tbEkrb1l5IMeki1TdEeV6g",
       "requirements": [
         "Başvuru dönemi: 15 Aralık – 30 Aralık",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": true,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=JH%2bqGrYUloz673tEdRLTPosrhO6wECP2fjhXMyoW7y%2fqGzm%2bPeOG8kBYDdzsVBEzHDIna%2bZtidFKanyah6pu4FU7h1U6Dq1p%2bSBbNoCMJIUoTwrTGyyK5N1rcsWn4jSo"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=BlhNv6f0K08atv%2bhpk0MvlGEkNLKCpYB5X6FeVwt2gRIw4GjGLHcaHIJ9PRCI8b8FjXv3NfkYZdsm5hzYzGzMs9qfv%2fJfjyzewZINcMKD1tbEkrb1l5IMeki1TdEeV6g"
     },
     {
       "id": "sbb-a38174d6b532fe87",
@@ -2325,14 +2339,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=8QYZ9xqdOlh0AZaOJ5O8A56%2b05SOXgnzzapr0%2fcYuGZaZOKh3wt8ZJuwThbBZGCxPvjUo7LE06kfcvAaeNCf9SOdKWXIKQdr7EwOP6DF73eJgO0DDrHFW2F6JhlbaxCX",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=nHZ%2bGZeumVvK35ZiSGVOX1xSE75CGtu1MR%2bEYdwj1K90C3OYWGdlAF%2fe4w7VQRHuy8jvWvftZPDDgz0vyj2OXsnvo%2fGb3NgusgUbUwLFm2mILfSXXH4IWQhL2ddxn6ZJ",
       "requirements": [
         "Başvuru dönemi: 20 Ocak – 22 Ocak",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=8QYZ9xqdOlh0AZaOJ5O8A56%2b05SOXgnzzapr0%2fcYuGZaZOKh3wt8ZJuwThbBZGCxPvjUo7LE06kfcvAaeNCf9SOdKWXIKQdr7EwOP6DF73eJgO0DDrHFW2F6JhlbaxCX"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=nHZ%2bGZeumVvK35ZiSGVOX1xSE75CGtu1MR%2bEYdwj1K90C3OYWGdlAF%2fe4w7VQRHuy8jvWvftZPDDgz0vyj2OXsnvo%2fGb3NgusgUbUwLFm2mILfSXXH4IWQhL2ddxn6ZJ"
     },
     {
       "id": "kk-176e884d03269568",
@@ -2485,14 +2499,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=k2YauIhVE1pzE6UY7afDTnqRff5%2f05RKsbzqQXRdn4ZNdXar4%2bD7%2fpfcD%2bfJc%2fTLxb0%2f%2f0nNV4TvTtp20CmyWWQDMgVmIhs0OWOuhun%2fxiDbjnBWkdALrglkBUf64k0u",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=GFZstq1sxV3JRsNH8mc1oEgt%2fOIVbOna6PpnyghYwS6uECboLD0q5pkXh6fv1PgZAAVc%2fcL6HrtzVX4jzccONudQ9LKvkKdPFsLh%2f9xSqZg1GiFOemILGEELwFhqQB9U",
       "requirements": [
         "Başvuru dönemi: 14 Aralık – 28 Aralık",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=k2YauIhVE1pzE6UY7afDTnqRff5%2f05RKsbzqQXRdn4ZNdXar4%2bD7%2fpfcD%2bfJc%2fTLxb0%2f%2f0nNV4TvTtp20CmyWWQDMgVmIhs0OWOuhun%2fxiDbjnBWkdALrglkBUf64k0u"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=GFZstq1sxV3JRsNH8mc1oEgt%2fOIVbOna6PpnyghYwS6uECboLD0q5pkXh6fv1PgZAAVc%2fcL6HrtzVX4jzccONudQ9LKvkKdPFsLh%2f9xSqZg1GiFOemILGEELwFhqQB9U"
     },
     {
       "id": "sbb-b353e199dd80e168",
@@ -2517,14 +2531,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=R%2fsZznceejNP%2foiNB3cWN7CtaqSzqKqiKyw3jvbBf1srebys6wGY0hww5GayvM2vC4Q%2bYY18jezyYxDkFQG8TS%2bSwK6ZR0voXkVfNxYmn8a0P2iqFEyinV2w21hEwtxj",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=STNJjGYKW%2fiol83DrWYk3%2be5Fx2%2bsWOBfQQEml39i5TP3XmBmG6kuh4jwf8cdqAHimT3Pyj4i8MGVzdZqYL6erq5g255WVLafDEr%2fuVsSd8akeo8mQcvxsraxeNlzymB",
       "requirements": [
         "Başvuru dönemi: 14 Aralık – 28 Aralık",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=R%2fsZznceejNP%2foiNB3cWN7CtaqSzqKqiKyw3jvbBf1srebys6wGY0hww5GayvM2vC4Q%2bYY18jezyYxDkFQG8TS%2bSwK6ZR0voXkVfNxYmn8a0P2iqFEyinV2w21hEwtxj"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=STNJjGYKW%2fiol83DrWYk3%2be5Fx2%2bsWOBfQQEml39i5TP3XmBmG6kuh4jwf8cdqAHimT3Pyj4i8MGVzdZqYL6erq5g255WVLafDEr%2fuVsSd8akeo8mQcvxsraxeNlzymB"
     },
     {
       "id": "sbb-1bdb46614619f991",
@@ -2549,14 +2563,14 @@
       "eligibilityLabel": "Şartları İncele",
       "eligibilityNote": "Özel bölüm, dil/sınav veya yaş kriterleri içerebilir; başvuru kılavuzunu kontrol edin.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=8tWLUbRCz9TFKyFPbvrHPLrjhkIS8e03yNy5vURRnNIYUxf2HwTdyJOw7zNqIzlj0LV%2f5c9dXDOlruBOHwB15WlqRlfK4dMlQY7wEa4ejbG%2f5os2jrulZyfvkXJ9BccU",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=FrKhyeN1KOtc1U0dBJpdqfkDL8Ztw7fXqCqAfb0wWMP731iNoLPhg4RzCvZ5Jf10pIlf2jGRISt%2fqIW6VvRqalQeMdnqLGNVmddjxU9volY3TlH4IUXmHHdwM8LX4jEX",
       "requirements": [
         "Başvuru dönemi: 14 Aralık – 28 Aralık",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": true,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=8tWLUbRCz9TFKyFPbvrHPLrjhkIS8e03yNy5vURRnNIYUxf2HwTdyJOw7zNqIzlj0LV%2f5c9dXDOlruBOHwB15WlqRlfK4dMlQY7wEa4ejbG%2f5os2jrulZyfvkXJ9BccU"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=FrKhyeN1KOtc1U0dBJpdqfkDL8Ztw7fXqCqAfb0wWMP731iNoLPhg4RzCvZ5Jf10pIlf2jGRISt%2fqIW6VvRqalQeMdnqLGNVmddjxU9volY3TlH4IUXmHHdwM8LX4jEX"
     },
     {
       "id": "sbb-e45a7b0781fef026",
@@ -2581,14 +2595,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=bd2grmb6buc8bg2m8cT5hAFbh11vLKancwBj8tq9%2bb9ct090iNowSQvhnYQKwpzJQDaojhJZte9NsQxP7Hjn6wksEhsCD7oWAl4726eLevu3C6EpD%2fjtpFEGNF9rq7g8",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=pFQfOAqax49qjZdTkeB2MfbTp5wYlOAz5wxx%2by%2bXR2pOB0DujAFLdq9wutHx46mzOj2fihmjBoETNFl5K8%2fpUZtTIeHBkY2pKucKCJRihvwu3oxI03EMoizib5YPcDeL",
       "requirements": [
         "Başvuru dönemi: 14 Aralık – 29 Aralık",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=bd2grmb6buc8bg2m8cT5hAFbh11vLKancwBj8tq9%2bb9ct090iNowSQvhnYQKwpzJQDaojhJZte9NsQxP7Hjn6wksEhsCD7oWAl4726eLevu3C6EpD%2fjtpFEGNF9rq7g8"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=pFQfOAqax49qjZdTkeB2MfbTp5wYlOAz5wxx%2by%2bXR2pOB0DujAFLdq9wutHx46mzOj2fihmjBoETNFl5K8%2fpUZtTIeHBkY2pKucKCJRihvwu3oxI03EMoizib5YPcDeL"
     },
     {
       "id": "sbb-209939e4d6d5075c",
@@ -2613,14 +2627,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=0%2f3iOtsDz3hEYx9mjfqEKSdzXR%2b7FRSa1VywQo1I1jUkj%2bvhxgLuTx%2bVkmOXZ8sAWzBXbFATgFKXJTVXWd%2bFGGbm84nR4LT6vSajLa7vQogAWAAaTslirZJ2L75nSkrX",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=83vu%2b%2bOBN0HklxqJXlugOFnc6i9SgUNR%2bSS4pWIoQmBOTQyobs6o6JhXRhiYyOaWBLQnbp67ZTGcPHqn4shs2uJTFRBPhsDBPqBKdzGEcI7eC%2fbazNj8dxcYHhbEO9To",
       "requirements": [
         "Başvuru dönemi: 6 Ocak – 20 Ocak",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=0%2f3iOtsDz3hEYx9mjfqEKSdzXR%2b7FRSa1VywQo1I1jUkj%2bvhxgLuTx%2bVkmOXZ8sAWzBXbFATgFKXJTVXWd%2bFGGbm84nR4LT6vSajLa7vQogAWAAaTslirZJ2L75nSkrX"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=83vu%2b%2bOBN0HklxqJXlugOFnc6i9SgUNR%2bSS4pWIoQmBOTQyobs6o6JhXRhiYyOaWBLQnbp67ZTGcPHqn4shs2uJTFRBPhsDBPqBKdzGEcI7eC%2fbazNj8dxcYHhbEO9To"
     },
     {
       "id": "kk-698d6fcdcc9e10dd",
@@ -2837,14 +2851,14 @@
       "eligibilityLabel": "Şartları İncele",
       "eligibilityNote": "Özel bölüm, dil/sınav veya yaş kriterleri içerebilir; başvuru kılavuzunu kontrol edin.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=FFfEQdbiERajl1distwFkviJc%2f6%2b87QB2H8zhZub3qLXgn0w6UFvvRwZcKfdFNGhGnhOGeFZbGfYzXuhmiNUpu5ABywi6YSguDGvqv5rkvOe0cIjdkFNJ0Z8gONkM9W7",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=rU%2bxmUbrfi8Wk3v5TnAM6L0rbCf2wIJFn48BjqyxU7D8giqHl2OSS3peWWNuFYbOWdNMHdW94Fy3n4znoWen7%2bN1Kop%2ffVPegYHKqPtKJszfDm1GkbPJ8vGT15jMRmNV",
       "requirements": [
         "Başvuru dönemi: 28 Aralık – 8 Ocak",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": true,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=FFfEQdbiERajl1distwFkviJc%2f6%2b87QB2H8zhZub3qLXgn0w6UFvvRwZcKfdFNGhGnhOGeFZbGfYzXuhmiNUpu5ABywi6YSguDGvqv5rkvOe0cIjdkFNJ0Z8gONkM9W7"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=rU%2bxmUbrfi8Wk3v5TnAM6L0rbCf2wIJFn48BjqyxU7D8giqHl2OSS3peWWNuFYbOWdNMHdW94Fy3n4znoWen7%2bN1Kop%2ffVPegYHKqPtKJszfDm1GkbPJ8vGT15jMRmNV"
     },
     {
       "id": "sbb-ef9df28a702c7358",
@@ -2869,14 +2883,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ZQo20zm8dmGW0iBzkJ7aeFNsGVoFV4rr0gcH2or21RV3Je5AE22bZrk2LA10rVpuluaO7l5gJzUhiaY3AUCnzmMaKJZ9CRHPVpLKtiPrFsSN8nueslO8f8P69Wem%2bRUl",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=pP3dvZtcGrO0QOLeEAqAqNHJ75HC6Qw1ST4SUAW4IRWRt5OuU0EAN2h83FKK3oIWk7T9z9oCRoIfAVHHL28Frbe0EAF%2bZwB7e4QocPt4OAKQOpIVsA6ZmhT6Hf5rjzMQ",
       "requirements": [
         "Başvuru dönemi: 10 Aralık – 28 Aralık",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ZQo20zm8dmGW0iBzkJ7aeFNsGVoFV4rr0gcH2or21RV3Je5AE22bZrk2LA10rVpuluaO7l5gJzUhiaY3AUCnzmMaKJZ9CRHPVpLKtiPrFsSN8nueslO8f8P69Wem%2bRUl"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=pP3dvZtcGrO0QOLeEAqAqNHJ75HC6Qw1ST4SUAW4IRWRt5OuU0EAN2h83FKK3oIWk7T9z9oCRoIfAVHHL28Frbe0EAF%2bZwB7e4QocPt4OAKQOpIVsA6ZmhT6Hf5rjzMQ"
     },
     {
       "id": "sbb-232c62aace67d5d5",
@@ -2901,14 +2915,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=apskg8dprNpfb6K1DvbUkJjJc1UAHaPHTpCf60f3dcwdKXgwLYmQqNHn%2fwcSdD1dojvfx8BpWiv8FpPQpWZctmkcJO4ij%2bf4%2fnHPKi8sHTCr1jptf8mCjzUB%2fjhvRCBv",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=RtRHfLemVtHnfMp7u2kF3LYiPHYvduPmzAa8VeT0G4Sk9j%2fk1%2bTzIbH3ZMsowrfqDBc0UJ2S2UqirEBc1gmk4mw9KtiR27%2bq%2flVJhvRPkwxTw8EvbaKlKho3SMhAWLRf",
       "requirements": [
         "Başvuru dönemi: 21 Aralık – 31 Aralık",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=apskg8dprNpfb6K1DvbUkJjJc1UAHaPHTpCf60f3dcwdKXgwLYmQqNHn%2fwcSdD1dojvfx8BpWiv8FpPQpWZctmkcJO4ij%2bf4%2fnHPKi8sHTCr1jptf8mCjzUB%2fjhvRCBv"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=RtRHfLemVtHnfMp7u2kF3LYiPHYvduPmzAa8VeT0G4Sk9j%2fk1%2bTzIbH3ZMsowrfqDBc0UJ2S2UqirEBc1gmk4mw9KtiR27%2bq%2flVJhvRPkwxTw8EvbaKlKho3SMhAWLRf"
     },
     {
       "id": "kk-e01c2e22059d65ed",
@@ -2965,14 +2979,14 @@
       "eligibilityLabel": "Şartlı Uygun",
       "eligibilityNote": "Mesleki sertifika, fiziki yeterlilik veya ek değerlendirme şartı bulunabilir.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=VME%2bRUrpUDX%2feYBrGmkUnN7qDF2KLv6qTs9hlcYi%2bEjOySYJL5ULQ7HuSviGqDIl7fb72IoBgxtnZISM3crMY32%2bCDHWLbqpSzHT0qN8A1%2bl5oAnXQcs5DDq%2bPoHghRq",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=2jJ8kVp%2fojaVRtDrzNa4TcSv5N4opzBnUciwyKw5%2fvimnrXjlxO1KKr9ValBEU4vWLoJQjeFfpWBjNF1OvMmdy8KUCi3MZGORgBEIIViRlXIP20qliRz2jblbbfrEIzh",
       "requirements": [
         "Başvuru dönemi: 9 Aralık – 29 Aralık",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": true,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=VME%2bRUrpUDX%2feYBrGmkUnN7qDF2KLv6qTs9hlcYi%2bEjOySYJL5ULQ7HuSviGqDIl7fb72IoBgxtnZISM3crMY32%2bCDHWLbqpSzHT0qN8A1%2bl5oAnXQcs5DDq%2bPoHghRq"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=2jJ8kVp%2fojaVRtDrzNa4TcSv5N4opzBnUciwyKw5%2fvimnrXjlxO1KKr9ValBEU4vWLoJQjeFfpWBjNF1OvMmdy8KUCi3MZGORgBEIIViRlXIP20qliRz2jblbbfrEIzh"
     },
     {
       "id": "sbb-1322d1c217a83cc9",
@@ -2997,14 +3011,14 @@
       "eligibilityLabel": "Şartlı Uygun",
       "eligibilityNote": "Mesleki sertifika, fiziki yeterlilik veya ek değerlendirme şartı bulunabilir.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=oPrYaXL7NrdHgi%2fv9kLEdsq8mr8x3gjvkJjuCC8CSf8FgvMyti6njoSl80l03FExzqmsQMfuJlVCVnLKlmke1VZS8uTw8kTNWIl6XybG4yC4Zze50TIrb14iOhHOfmoz",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=LuRXI%2bmGj70JlGwoyB5MKfg%2bsW09XoBVu7UKBCPf9Wt86IvjReQol2lqAkX92cTbV2CpEXPBdc94bJP%2f911LlmRMO2jfMPpZpLiI1CCl15u3VW9mmDW85UWHSYWmSW2i",
       "requirements": [
         "Başvuru dönemi: 9 Aralık – 29 Aralık",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": true,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=oPrYaXL7NrdHgi%2fv9kLEdsq8mr8x3gjvkJjuCC8CSf8FgvMyti6njoSl80l03FExzqmsQMfuJlVCVnLKlmke1VZS8uTw8kTNWIl6XybG4yC4Zze50TIrb14iOhHOfmoz"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=LuRXI%2bmGj70JlGwoyB5MKfg%2bsW09XoBVu7UKBCPf9Wt86IvjReQol2lqAkX92cTbV2CpEXPBdc94bJP%2f911LlmRMO2jfMPpZpLiI1CCl15u3VW9mmDW85UWHSYWmSW2i"
     },
     {
       "id": "kk-572d05dccfe1463d",
@@ -3093,14 +3107,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=D3JL5NBZaVCLoo458lRgb6alBx5MvGxF3l9z8AXLcw5Iv4OPd7ZFDjVtCAGBDQzNBKWcmfHriJbBBHFSuyjP%2fxDoGI2wv5Ltu4p78s5tB3r2Kxdj9Q%2f6R7kU%2b4uiZ%2b2T",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=QVUfuxDboBi2QYdGWk8IhyxpTPiY7rBlMc7fYAj%2bDr8r87XP90ejG9tC4dWKxS6yhTm7C0625B0y38VSRFsngoQuJmiLJy3NngfvqN0onxRaLDkAP9Qt4GSej94GL8GP",
       "requirements": [
         "Başvuru dönemi: 16 Aralık – 30 Aralık",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=D3JL5NBZaVCLoo458lRgb6alBx5MvGxF3l9z8AXLcw5Iv4OPd7ZFDjVtCAGBDQzNBKWcmfHriJbBBHFSuyjP%2fxDoGI2wv5Ltu4p78s5tB3r2Kxdj9Q%2f6R7kU%2b4uiZ%2b2T"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=QVUfuxDboBi2QYdGWk8IhyxpTPiY7rBlMc7fYAj%2bDr8r87XP90ejG9tC4dWKxS6yhTm7C0625B0y38VSRFsngoQuJmiLJy3NngfvqN0onxRaLDkAP9Qt4GSej94GL8GP"
     },
     {
       "id": "sbb-f8d43f897408dfa9",
@@ -3125,14 +3139,14 @@
       "eligibilityLabel": "Şartları İncele",
       "eligibilityNote": "Özel bölüm, dil/sınav veya yaş kriterleri içerebilir; başvuru kılavuzunu kontrol edin.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=wuSRjK9H3QO60l8Gftu1xocHSvlBIsqGGxevsL4nQWjPI50jNhlLV9t8xHyS6WZ2Qd41IDIsPqFbwmBZNZF1wsYcJdB5w0hYZmOD2hA19S3JA07TCbiUMfXyQZ7jogpE",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=mMuSydjlLyDMtk%2beUVqUcrrlzPT1DcxDzwFq4kn%2fuVqJ7yPA%2fKdvu6V2P4EDvOOLl4Fy11JkunXYGnXiUBnQSN4HO5iSl%2bKlO3NBHd4w2LOnMLUXFcujqtUmg%2bgDJEzo",
       "requirements": [
         "Başvuru dönemi: 8 Aralık – 8 Ocak",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": true,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=wuSRjK9H3QO60l8Gftu1xocHSvlBIsqGGxevsL4nQWjPI50jNhlLV9t8xHyS6WZ2Qd41IDIsPqFbwmBZNZF1wsYcJdB5w0hYZmOD2hA19S3JA07TCbiUMfXyQZ7jogpE"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=mMuSydjlLyDMtk%2beUVqUcrrlzPT1DcxDzwFq4kn%2fuVqJ7yPA%2fKdvu6V2P4EDvOOLl4Fy11JkunXYGnXiUBnQSN4HO5iSl%2bKlO3NBHd4w2LOnMLUXFcujqtUmg%2bgDJEzo"
     },
     {
       "id": "sbb-c0deaf553f65a64a",
@@ -3157,14 +3171,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=HVCI2uEj9BLqxohsnz4CbywBUQNYUkj5EdL%2buCB2dYd43LzkpOllDbTIwwFQoQxJx2hDX7hUrSmWsAFiY1J%2bxKPDy4lnkgPN4Lq58UrxE1Me%2fcLc0dfKsADcPnI12rfD",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=RAp3iIs2zYKH6exwJymSa6fneUU0QGbanZOD4TQ0DM8IgUhaujeOW2DmfdHJ%2bEhEYK%2fvVmT16OdxmhAumfMsPqazzNdqz%2fj0IK8%2bbtyaH%2ftnhe8EmytNKxYDU3B8wnXw",
       "requirements": [
         "Başvuru dönemi: 18 Ocak – 20 Ocak",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=HVCI2uEj9BLqxohsnz4CbywBUQNYUkj5EdL%2buCB2dYd43LzkpOllDbTIwwFQoQxJx2hDX7hUrSmWsAFiY1J%2bxKPDy4lnkgPN4Lq58UrxE1Me%2fcLc0dfKsADcPnI12rfD"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=RAp3iIs2zYKH6exwJymSa6fneUU0QGbanZOD4TQ0DM8IgUhaujeOW2DmfdHJ%2bEhEYK%2fvVmT16OdxmhAumfMsPqazzNdqz%2fj0IK8%2bbtyaH%2ftnhe8EmytNKxYDU3B8wnXw"
     },
     {
       "id": "kk-d711630c2f055590",
@@ -3221,14 +3235,14 @@
       "eligibilityLabel": "Şartları İncele",
       "eligibilityNote": "Özel bölüm, dil/sınav veya yaş kriterleri içerebilir; başvuru kılavuzunu kontrol edin.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=3T4dcCLDP4EVLNoEo93Iz8tZhFuwJQ1fCWPG1qzZR3crczy1dRPh13wUcKO5qf3pIsWe55%2fIh6vJ2cbjahwJXDQogCGr%2f2KTYN8Gjic2K7FHk6ceEV%2b7vZxcGNKbME3w",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=cBh4cjpKaf4ZLmpSxg1jsbtXWeWkq4ZsA2bHcOzEOlHcAShdbH89hBT1eAwCOS%2bJHYw4NX2hZGdA1Zacvj7OZgA9cMBJc6d15Nx1fK0ja8VIHjCLCnY8DQxf%2bdguTjts",
       "requirements": [
         "Başvuru dönemi: 14 Aralık – 31 Aralık",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": true,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=3T4dcCLDP4EVLNoEo93Iz8tZhFuwJQ1fCWPG1qzZR3crczy1dRPh13wUcKO5qf3pIsWe55%2fIh6vJ2cbjahwJXDQogCGr%2f2KTYN8Gjic2K7FHk6ceEV%2b7vZxcGNKbME3w"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=cBh4cjpKaf4ZLmpSxg1jsbtXWeWkq4ZsA2bHcOzEOlHcAShdbH89hBT1eAwCOS%2bJHYw4NX2hZGdA1Zacvj7OZgA9cMBJc6d15Nx1fK0ja8VIHjCLCnY8DQxf%2bdguTjts"
     },
     {
       "id": "sbb-8b3d93d324ddf2cc",
@@ -3253,14 +3267,14 @@
       "eligibilityLabel": "Şartlı Uygun",
       "eligibilityNote": "Mesleki sertifika, fiziki yeterlilik veya ek değerlendirme şartı bulunabilir.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=CeYtYi6fDv2y3X1U62Trb2c1OCsrwo3c10CVvZIFildLD3pjpyBKGNy%2fz3gGH9bAUf99LI0eGeFoL9w73YYTYlFypXwvmkGAfhbtm7hoNSJL25dzfJYMckwG6zyL77AR",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Xj852q5SFCAPkzEUPcEy6r07SYqGRU%2bw93XKnPMMG4KufS2VX3dHyLtXb%2fRvmXCZbwr9tDWMM6XCl1x8MkqvNXnMsruePIXEdTP0T91bxYabxPIKtPPXqWloIjD7ITjv",
       "requirements": [
         "Başvuru dönemi: 25 Aralık – 11 Ocak",
         "İstihdam türü: Kamu İşçisi",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=CeYtYi6fDv2y3X1U62Trb2c1OCsrwo3c10CVvZIFildLD3pjpyBKGNy%2fz3gGH9bAUf99LI0eGeFoL9w73YYTYlFypXwvmkGAfhbtm7hoNSJL25dzfJYMckwG6zyL77AR"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Xj852q5SFCAPkzEUPcEy6r07SYqGRU%2bw93XKnPMMG4KufS2VX3dHyLtXb%2fRvmXCZbwr9tDWMM6XCl1x8MkqvNXnMsruePIXEdTP0T91bxYabxPIKtPPXqWloIjD7ITjv"
     },
     {
       "id": "sbb-09d89f7e11a57659",
@@ -3285,14 +3299,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=O1XWoiKgOM%2fwT0HmwQUZFEgkc%2fKBYeO3XV8Pt716%2bR2OuSAlRF6ERfAEp0t9aClIlr36aVVjoJXtIOijG%2bV6ZzcHQV02Q%2b4r8Razyw2el4%2fRpSyJfd4Xs3kAJtf0Lv%2fS",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=VOhK9oTYlQaqORRdWD29mweEovjZo2lzXUiCsiAOv6qEg%2fG6fI8RTuu8o6PuxlVVzSekW49K8QlWf4o0JJySAw7Tz2Tdt6a2etLs8144CHTP50uOvEKS72Qimpe%2f56VJ",
       "requirements": [
         "Başvuru dönemi: 11 Ocak – 13 Ocak",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=O1XWoiKgOM%2fwT0HmwQUZFEgkc%2fKBYeO3XV8Pt716%2bR2OuSAlRF6ERfAEp0t9aClIlr36aVVjoJXtIOijG%2bV6ZzcHQV02Q%2b4r8Razyw2el4%2fRpSyJfd4Xs3kAJtf0Lv%2fS"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=VOhK9oTYlQaqORRdWD29mweEovjZo2lzXUiCsiAOv6qEg%2fG6fI8RTuu8o6PuxlVVzSekW49K8QlWf4o0JJySAw7Tz2Tdt6a2etLs8144CHTP50uOvEKS72Qimpe%2f56VJ"
     },
     {
       "id": "sbb-efbe086e3dfb9dfb",
@@ -3317,14 +3331,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=vX9WLvQ0XmuNoDH3aHB3zozdS41Efjiz6AxVhZT2XUzG7BtyqeLK6765%2fYaTRTgWo10zQjk%2fwdNJowe7W4TNih5k%2fyhC6Dw0Ihbman9F2EdzTEEEyl6ELXld62pRzkzU",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=WxQ%2b%2btm0AeqYqWf2s9zlG92oCGY5N2PSxbmMGPKAHn99IXG15%2bJpXs0RU9qqmiKmEU%2bWKUhDA1z3ZoTYt%2fayPkwGWvQE2dqVexRbLxmpZZ%2bpXd0exLK7m0ckgM4FQx%2f3",
       "requirements": [
         "Başvuru dönemi: 24 Aralık – 14 Ocak",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=vX9WLvQ0XmuNoDH3aHB3zozdS41Efjiz6AxVhZT2XUzG7BtyqeLK6765%2fYaTRTgWo10zQjk%2fwdNJowe7W4TNih5k%2fyhC6Dw0Ihbman9F2EdzTEEEyl6ELXld62pRzkzU"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=WxQ%2b%2btm0AeqYqWf2s9zlG92oCGY5N2PSxbmMGPKAHn99IXG15%2bJpXs0RU9qqmiKmEU%2bWKUhDA1z3ZoTYt%2fayPkwGWvQE2dqVexRbLxmpZZ%2bpXd0exLK7m0ckgM4FQx%2f3"
     },
     {
       "id": "sbb-86f8285d1b32f38e",
@@ -3349,14 +3363,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=PaGKJOhpOLxQ%2bg6NEod77mNexmy1VOx0utzP0INMPPAXQKRQjxQEhlj7Q8m5jvyr1d5tapd%2fJS59hBrOQbVjJs1M9oT6%2fBSOKGAsYUEYPx%2bqOc6HZMQjicpH%2fZTcFXWD",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=CCNSq2EFnesmS5hobDz2o1qDH%2fxnkoVWJCXfk5Y2kUVvZM6CeMuvS7mwQ1jlc0iz5Xo6Th2nT%2bS%2fqdVj25wYnOPr9Mh2K2ZMlMzV2F35XVjuqmbbUprQYFOlF3P%2fGLFz",
       "requirements": [
         "Başvuru dönemi: 25 Ocak – 27 Ocak",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=PaGKJOhpOLxQ%2bg6NEod77mNexmy1VOx0utzP0INMPPAXQKRQjxQEhlj7Q8m5jvyr1d5tapd%2fJS59hBrOQbVjJs1M9oT6%2fBSOKGAsYUEYPx%2bqOc6HZMQjicpH%2fZTcFXWD"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=CCNSq2EFnesmS5hobDz2o1qDH%2fxnkoVWJCXfk5Y2kUVvZM6CeMuvS7mwQ1jlc0iz5Xo6Th2nT%2bS%2fqdVj25wYnOPr9Mh2K2ZMlMzV2F35XVjuqmbbUprQYFOlF3P%2fGLFz"
     },
     {
       "id": "sbb-984bdac1124e98b6",
@@ -3381,14 +3395,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=RxkNX7b8iTQZWANM2vHRfttSIAw9wayA3uHwA9fVrlbcpBg2bWqvhlfXCgTjLeYNuxg%2bA%2ftK%2by3tJz7PoZOkS5%2bxHxe3kW1wpR2dI25Tg3lQO4FnHCUrJWPBAjBj5PPc",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=soZde6aikZVCGPO%2fiTd8s8s4%2fLlDBLj6q7gIcqaVYkIurLoNWQGNhzjBqgj9uMg66o3dKG97Oqwze4eKRX4Ea9DNf3Gab%2b%2fRiMkBCsI0SOK%2frori2h8mHRlkG8G34J9f",
       "requirements": [
         "Başvuru dönemi: 6 Ocak – 8 Ocak",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=RxkNX7b8iTQZWANM2vHRfttSIAw9wayA3uHwA9fVrlbcpBg2bWqvhlfXCgTjLeYNuxg%2bA%2ftK%2by3tJz7PoZOkS5%2bxHxe3kW1wpR2dI25Tg3lQO4FnHCUrJWPBAjBj5PPc"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=soZde6aikZVCGPO%2fiTd8s8s4%2fLlDBLj6q7gIcqaVYkIurLoNWQGNhzjBqgj9uMg66o3dKG97Oqwze4eKRX4Ea9DNf3Gab%2b%2fRiMkBCsI0SOK%2frori2h8mHRlkG8G34J9f"
     },
     {
       "id": "sbb-bdf513fca17ee0f1",
@@ -3413,14 +3427,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Hy3vYqSoi%2f2ClmJ4jP1JlfSMnl1ozYs5CAjhm6UNHhP8xvBeUowDU4yRqQGTWd6sKsUB3CH%2bETc3vKBmiSTQ%2b0Adgt8K8HLA7DwFU0%2bi6%2btK5fWzFOV5YVVf01K3bHjV",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=NiLtGaLciSh6zVBtSqWjnh71JkhNoA12zDLdgQnHVA79ZS16JTNlb%2fpAeh%2bf2snf773LyZgKAyHp4JWk9TaBNBxcfUQZGvE6ufcBE5n9OC%2f7PA7oWLHhZi7%2bYFv2WtN8",
       "requirements": [
         "Başvuru dönemi: 18 Ocak – 20 Ocak",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Hy3vYqSoi%2f2ClmJ4jP1JlfSMnl1ozYs5CAjhm6UNHhP8xvBeUowDU4yRqQGTWd6sKsUB3CH%2bETc3vKBmiSTQ%2b0Adgt8K8HLA7DwFU0%2bi6%2btK5fWzFOV5YVVf01K3bHjV"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=NiLtGaLciSh6zVBtSqWjnh71JkhNoA12zDLdgQnHVA79ZS16JTNlb%2fpAeh%2bf2snf773LyZgKAyHp4JWk9TaBNBxcfUQZGvE6ufcBE5n9OC%2f7PA7oWLHhZi7%2bYFv2WtN8"
     },
     {
       "id": "kk-513e68c0bc20a084",
@@ -3477,14 +3491,14 @@
       "eligibilityLabel": "Şartları İncele",
       "eligibilityNote": "Özel bölüm, dil/sınav veya yaş kriterleri içerebilir; başvuru kılavuzunu kontrol edin.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=MFPYol2DcvfcI334Mq0P0Yj8wPxzrWtmDhzdLTvOHKZk138WuRt4ZXUCWnIQ%2bqtbJvomh%2b6a65LIFe8OjOQsWLY2P%2b0JR8N1kRBSRSehcSeRJBnhfd884IA7tD2%2fhHWW",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=o%2fd9jbLrCA6QAIj5nlod3wi%2fknJGHgXVaxOLv6gzwe36sWYrHKUJYdXioo4B0q25Vc8UYPBJTIPhlaz6FScTayV%2fdZz8WLCYlve%2byy0n6Io10PWhzvMjdrAMhlQLlqbn",
       "requirements": [
         "Başvuru dönemi: 21 Aralık – 28 Aralık",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": true,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=MFPYol2DcvfcI334Mq0P0Yj8wPxzrWtmDhzdLTvOHKZk138WuRt4ZXUCWnIQ%2bqtbJvomh%2b6a65LIFe8OjOQsWLY2P%2b0JR8N1kRBSRSehcSeRJBnhfd884IA7tD2%2fhHWW"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=o%2fd9jbLrCA6QAIj5nlod3wi%2fknJGHgXVaxOLv6gzwe36sWYrHKUJYdXioo4B0q25Vc8UYPBJTIPhlaz6FScTayV%2fdZz8WLCYlve%2byy0n6Io10PWhzvMjdrAMhlQLlqbn"
     },
     {
       "id": "sbb-9f989a645483957b",
@@ -3509,14 +3523,14 @@
       "eligibilityLabel": "Şartları İncele",
       "eligibilityNote": "Özel bölüm, dil/sınav veya yaş kriterleri içerebilir; başvuru kılavuzunu kontrol edin.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Pt0JVJhyyxEFDifkQf8vJrUoyPdYpzeTvTAXIbov92%2bDQqzI%2b9l13f1eEi2lW4v2UW8mS5y1TPas2Bz4LeznQUkdw5EmogZL2SVGTq2M5oZnzfIXBAIWw5EWlADs77sH",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=qE32zAEP8dmUdrrZxnV%2boo%2ba%2f%2b2a%2f5DPRCNcWMSEoHw0cfp%2bABtTi1GY5Xb4KCSLl1P%2funsVhnLziyp%2fGScBogK2dmQwM8%2buCPGGdTIRlFwq%2bmkNiZ7aEgIJeXrRIWJ6",
       "requirements": [
         "Başvuru dönemi: 21 Aralık – 31 Aralık",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": true,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Pt0JVJhyyxEFDifkQf8vJrUoyPdYpzeTvTAXIbov92%2bDQqzI%2b9l13f1eEi2lW4v2UW8mS5y1TPas2Bz4LeznQUkdw5EmogZL2SVGTq2M5oZnzfIXBAIWw5EWlADs77sH"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=qE32zAEP8dmUdrrZxnV%2boo%2ba%2f%2b2a%2f5DPRCNcWMSEoHw0cfp%2bABtTi1GY5Xb4KCSLl1P%2funsVhnLziyp%2fGScBogK2dmQwM8%2buCPGGdTIRlFwq%2bmkNiZ7aEgIJeXrRIWJ6"
     },
     {
       "id": "sbb-3caf242f284d283b",
@@ -3541,14 +3555,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=rKbUSa2XsXCi4jxudcHizvtAbgVkZKWXxY8hY%2bvdXtjK4tgvsUzy2Fn%2fo%2f7DFW%2fzhHOw0MSK9dWEmgxdM29eKRWGwD1Nr5ZszIOdVgNvCdOog3RTDiC1ATZaz1SQwKpu",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Nb4zqpfMYF18IwJKc1Bxpu1c9ApxQ4nAgbiSyxCfdBsw3%2fxt4%2bl7q%2bx5T9yvv2R0KK6DQTsYKf5Tim%2bPHubQFWhxzv0JjfU2fTOOEsFawwmsZM7%2fPchIPlVLUoHK8tKZ",
       "requirements": [
         "Başvuru dönemi: 4 Ocak – 8 Ocak",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=rKbUSa2XsXCi4jxudcHizvtAbgVkZKWXxY8hY%2bvdXtjK4tgvsUzy2Fn%2fo%2f7DFW%2fzhHOw0MSK9dWEmgxdM29eKRWGwD1Nr5ZszIOdVgNvCdOog3RTDiC1ATZaz1SQwKpu"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Nb4zqpfMYF18IwJKc1Bxpu1c9ApxQ4nAgbiSyxCfdBsw3%2fxt4%2bl7q%2bx5T9yvv2R0KK6DQTsYKf5Tim%2bPHubQFWhxzv0JjfU2fTOOEsFawwmsZM7%2fPchIPlVLUoHK8tKZ"
     },
     {
       "id": "sbb-f6d1ced2ea04424a",
@@ -3573,14 +3587,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=wvHjgI76e7YGrYRHOdnqG0j818X799k5dn7uncWzqVxy4riVvZL%2bNGmYqlnopRmP1Mk3krYReAOKjcueWWKdlzS2R2fp%2bqqDTTQ%2bl0Rrl%2fVC8ZOuvcNMS4m9IMvmH2pf",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=O1rqArFc%2ftqxIJbzabxH9YeHnn085JAt0tPnRmlYRF1QfX6%2bKJBDM%2bRe%2bl3toc%2bhomttW39T9MAAy%2f%2b2%2bWxTdncVWDhMJ9y5CA9QB6Gdqjt1RcuwA0SxSqlRKIejkEN0",
       "requirements": [
         "Başvuru dönemi: 6 Ocak – 8 Ocak",
         "İstihdam türü: 4/B Sözleşmeli",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=wvHjgI76e7YGrYRHOdnqG0j818X799k5dn7uncWzqVxy4riVvZL%2bNGmYqlnopRmP1Mk3krYReAOKjcueWWKdlzS2R2fp%2bqqDTTQ%2bl0Rrl%2fVC8ZOuvcNMS4m9IMvmH2pf"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=O1rqArFc%2ftqxIJbzabxH9YeHnn085JAt0tPnRmlYRF1QfX6%2bKJBDM%2bRe%2bl3toc%2bhomttW39T9MAAy%2f%2b2%2bWxTdncVWDhMJ9y5CA9QB6Gdqjt1RcuwA0SxSqlRKIejkEN0"
     },
     {
       "id": "sbb-fc3d51d1edc0b6d6",
@@ -3605,14 +3619,14 @@
       "eligibilityLabel": "Şartları İncele",
       "eligibilityNote": "Özel bölüm, dil/sınav veya yaş kriterleri içerebilir; başvuru kılavuzunu kontrol edin.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=a7V%2f8oIBT7Skh3Mbi43VhYXrRdf7PrlTMfuOaHTi2BhR9jL5zv8zZ6gNjxkyUU0WskRUJu9FpANiuj4cs%2b9%2fFNiht4kBZOPsPD8ADSLNvCbLACnwUDR2eDOFWoKq97hc",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=JStKhee%2bT1tblYUqB1nyf38zFjDWJTAWtyB%2bCAekjlbci1dUcsQC0IM3edXtUsKz0tgON3L%2bkgpK8Ir0pHdK9ATr51ruawPol%2f1ndd9PG%2fLbToU8nGLB7lpf0zgpdo%2bt",
       "requirements": [
         "Başvuru dönemi: 13 Ocak – 20 Ocak",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": true,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=a7V%2f8oIBT7Skh3Mbi43VhYXrRdf7PrlTMfuOaHTi2BhR9jL5zv8zZ6gNjxkyUU0WskRUJu9FpANiuj4cs%2b9%2fFNiht4kBZOPsPD8ADSLNvCbLACnwUDR2eDOFWoKq97hc"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=JStKhee%2bT1tblYUqB1nyf38zFjDWJTAWtyB%2bCAekjlbci1dUcsQC0IM3edXtUsKz0tgON3L%2bkgpK8Ir0pHdK9ATr51ruawPol%2f1ndd9PG%2fLbToU8nGLB7lpf0zgpdo%2bt"
     },
     {
       "id": "sbb-58188d5e1b45e377",
@@ -3637,14 +3651,14 @@
       "eligibilityLabel": "Tam Uygun",
       "eligibilityNote": "SBB Kamu İlan üzerinden yayınlanan güncel KPSS/kamu personel alımı.",
       "applicationChannel": "SBB Kamu İlan / Kurum Portalı",
-      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=jzS0SAK57cZx7nqOwu3ApmphSMPOn6PjG8qFH8srogzyj6SlWS8SgAivQTuphO%2fDKL6jv73OuxvQp3mdUqn26fh5leh0ujZoY8ICBWk9uyBlzcB7f9B3EY44CQejnMIX",
+      "listingUrl": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=kFbDI2aEXUikY0fSQgg1EqsITyNzX71kRj8UgvRnhF99CTtKq%2fjgwx3VCoVajby4NiVgnuqlPQVf3VaHN7%2b8egq8duOtujbHpoxXEC95PMxNmvWChjabMp8YMMPaJzTF",
       "requirements": [
         "Başvuru dönemi: 21 Aralık – 5 Ocak",
         "İstihdam türü: 657 Kadrolu",
         "KPSS puan türü, mezuniyet bölümü ve özel belgeler için resmi ilan metnini inceleyiniz"
       ],
       "hasInterview": false,
-      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=jzS0SAK57cZx7nqOwu3ApmphSMPOn6PjG8qFH8srogzyj6SlWS8SgAivQTuphO%2fDKL6jv73OuxvQp3mdUqn26fh5leh0ujZoY8ICBWk9uyBlzcB7f9B3EY44CQejnMIX"
+      "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=kFbDI2aEXUikY0fSQgg1EqsITyNzX71kRj8UgvRnhF99CTtKq%2fjgwx3VCoVajby4NiVgnuqlPQVf3VaHN7%2b8egq8duOtujbHpoxXEC95PMxNmvWChjabMp8YMMPaJzTF"
     },
     {
       "id": "osym-edc351bc1f1e28c5",

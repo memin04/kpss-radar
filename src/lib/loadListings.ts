@@ -15,6 +15,15 @@ export interface SourceStatus {
   error?: string;
 }
 
+export interface HealthHistoryEntry {
+  checkedAt: string;
+  date: string;
+  totalCount: number;
+  newCount: number;
+  sourceCounts: Record<string, number>;
+  warningsCount: number;
+}
+
 export interface LoadedListingsData {
   listings: KpssListing[];
   updatedAt: string | null;
@@ -24,6 +33,7 @@ export interface LoadedListingsData {
   newCount: number;
   sourceCounts: Record<string, number>;
   warnings: string[];
+  healthHistory: HealthHistoryEntry[];
 }
 
 function isValidBaseListing(item: unknown): item is KpssListing {
@@ -81,11 +91,11 @@ function parseWarnings(
 ): string[] {
   const list = Array.isArray(raw)
     ? raw.filter(
-        (item): item is string => typeof item === "string" && item.trim().length > 0
+        (item): item is string =>
+          typeof item === "string" && item.trim().length > 0
       )
     : [];
 
-  // Defensive check: ensure any source with 0 listings triggers a warning
   for (const [sourceName, count] of Object.entries(sourceCounts)) {
     if (count === 0) {
       const alreadyMentioned = list.some((w) => w.includes(sourceName));
@@ -96,6 +106,23 @@ function parseWarnings(
   }
 
   return list;
+}
+
+function parseHealthHistory(raw: unknown): HealthHistoryEntry[] {
+  if (!Array.isArray(raw)) return [];
+  return raw
+    .filter((entry): entry is HealthHistoryEntry => {
+      if (!entry || typeof entry !== "object") return false;
+      const e = entry as Record<string, unknown>;
+      return (
+        typeof e.checkedAt === "string" &&
+        typeof e.date === "string" &&
+        typeof e.totalCount === "number" &&
+        typeof e.sourceCounts === "object" &&
+        e.sourceCounts !== null
+      );
+    })
+    .slice(-7);
 }
 
 /**
@@ -123,6 +150,7 @@ export function loadListings(): LoadedListingsData {
           newCount?: unknown;
           sourceCounts?: unknown;
           warnings?: unknown;
+          healthHistory?: unknown;
           sources?: unknown;
           listings?: unknown;
         }
@@ -177,6 +205,10 @@ export function loadListings(): LoadedListingsData {
       sourceCounts
     );
 
+    const healthHistory = parseHealthHistory(
+      !Array.isArray(parsed) ? parsed?.healthHistory : undefined
+    );
+
     return {
       listings: validListings,
       updatedAt,
@@ -186,6 +218,7 @@ export function loadListings(): LoadedListingsData {
       newCount,
       sourceCounts,
       warnings,
+      healthHistory,
     };
   } catch {
     return createFallbackData();
@@ -202,5 +235,6 @@ function createFallbackData(): LoadedListingsData {
     newCount: 0,
     sourceCounts: {},
     warnings: [],
+    healthHistory: [],
   };
 }

@@ -34,6 +34,9 @@ jobs:
       - name: KPSS ilanlarını çek
         run: npm run fetch
 
+      - name: Veri duman testini çalıştır
+        run: npm run check
+
       - name: Tarama özetini oluştur
         id: summary
         run: |

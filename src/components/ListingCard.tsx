@@ -11,6 +11,7 @@ import {
   Info,
   Link2Off,
   MapPin,
+  StickyNote,
   XCircle,
 } from "lucide-react";
 import type { InstitutionAccent, KpssListing } from "@/data/mockListings";
@@ -31,6 +32,7 @@ interface ListingCardProps {
   referenceDate: string;
   isSaved: boolean;
   isReviewed: boolean;
+  hasNote?: boolean;
   onToggleSaved: (id: string) => void;
   onOpenDetail: (listing: KpssListing) => void;
 }
@@ -82,6 +84,7 @@ export function ListingCard({
   referenceDate,
   isSaved,
   isReviewed,
+  hasNote = false,
   onToggleSaved,
   onOpenDetail,
 }: ListingCardProps) {
@@ -133,6 +136,14 @@ export function ListingCard({
                 title="İncelendi olarak işaretlendi"
               >
                 <Check className="h-3.5 w-3.5" />
+              </span>
+            )}
+            {hasNote && (
+              <span
+                className="inline-flex shrink-0 items-center text-blue-600"
+                title="Bu ilana eklenmiş notunuz var"
+              >
+                <StickyNote className="h-3.5 w-3.5" />
               </span>
             )}
           </div>
