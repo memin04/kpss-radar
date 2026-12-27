@@ -1,14 +1,16 @@
 {
-  "updatedAt": "2026-12-26T21:59:27.182Z",
+  "updatedAt": "2026-12-27T12:45:28.059Z",
   "referenceDate": "2026-12-27",
   "totalCount": 126,
-  "newCount": 126,
+  "newCount": 0,
   "sourceCounts": {
     "ÖSYM Duyurular": 15,
     "Kariyer Kapısı": 40,
-    "SBB Kamu İlan": 71
+    "SBB Kamu İlan": 0
   },
-  "warnings": [],
+  "warnings": [
+    "SBB Kamu İlan kaynağından veri alınamadı (0 ilan): HTTP 403 Forbidden"
+  ],
   "healthHistory": [
     {
       "checkedAt": "2026-12-26T21:59:27.182Z",
@@ -21,6 +23,18 @@
         "SBB Kamu İlan": 71
       },
       "warningsCount": 0
+    },
+    {
+      "checkedAt": "2026-12-27T12:45:28.059Z",
+      "date": "2026-12-27",
+      "totalCount": 126,
+      "newCount": 0,
+      "sourceCounts": {
+        "ÖSYM Duyurular": 15,
+        "Kariyer Kapısı": 40,
+        "SBB Kamu İlan": 0
+      },
+      "warningsCount": 1
     }
   ],
   "sources": [
@@ -39,8 +53,9 @@
     {
       "name": "SBB Kamu İlan",
       "url": "https://kamuilan.sbb.gov.tr/",
-      "status": "ok",
-      "fetched": 71
+      "status": "error",
+      "fetched": 0,
+      "error": "HTTP 403 Forbidden"
     }
   ],
   "listings": [
