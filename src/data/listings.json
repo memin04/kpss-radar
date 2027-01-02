@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01T14:37:20.092Z",
-  "referenceDate": "2027-01-01",
+  "updatedAt": "2027-01-02T13:09:07.514Z",
+  "referenceDate": "2027-01-02",
   "totalCount": 161,
-  "newCount": 1,
+  "newCount": 0,
   "sourceCounts": {
     "ÖSYM Duyurular": 1,
     "Kariyer Kapısı": 48,
@@ -12,18 +12,6 @@
     "SBB Kamu İlan kaynağından veri alınamadı (0 ilan): HTTP 403 Forbidden"
   ],
   "healthHistory": [
-    {
-      "checkedAt": "2026-12-26T21:59:27.182Z",
-      "date": "2026-12-27",
-      "totalCount": 126,
-      "newCount": 126,
-      "sourceCounts": {
-        "ÖSYM Duyurular": 15,
-        "Kariyer Kapısı": 40,
-        "SBB Kamu İlan": 71
-      },
-      "warningsCount": 0
-    },
     {
       "checkedAt": "2026-12-27T12:45:28.059Z",
       "date": "2026-12-27",
@@ -89,6 +77,18 @@
       "date": "2027-01-01",
       "totalCount": 161,
       "newCount": 1,
+      "sourceCounts": {
+        "ÖSYM Duyurular": 1,
+        "Kariyer Kapısı": 48,
+        "SBB Kamu İlan": 0
+      },
+      "warningsCount": 1
+    },
+    {
+      "checkedAt": "2027-01-02T13:09:07.514Z",
+      "date": "2027-01-02",
+      "totalCount": 161,
+      "newCount": 0,
       "sourceCounts": {
         "ÖSYM Duyurular": 1,
         "Kariyer Kapısı": 48,
@@ -5003,7 +5003,7 @@
       "publishedAt": "2026-11-19",
       "deadline": null,
       "isActive": false,
-      "isNewToday": true,
+      "isNewToday": false,
       "eligibility": "kontrol_et",
       "eligibilityLabel": "Bilgilendirme",
       "eligibilityNote": "ÖSYM resmi sınav/sonuç duyurusu; detaylar için ilanı inceleyin.",
